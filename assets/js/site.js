@@ -12,6 +12,39 @@
   const filterButtons=[...document.querySelectorAll('[data-product-filter]')];
   const productCards=[...document.querySelectorAll('[data-product-card]')];
   filterButtons.forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.productFilter;filterButtons.forEach(item=>item.classList.toggle('active',item===button));productCards.forEach(card=>{const values=(card.dataset.categories||'').split(' ');card.classList.toggle('hidden',filter!=='all'&&!values.includes(filter));});}));
+  const productHero=document.querySelector('.product-hero');
+  const productName=productHero?.querySelector('h1')?.textContent.trim();
+  const productEnquiry=document.querySelector('#product-enquiry');
+  if(productHero&&productName&&productEnquiry){
+    const whatsappMessage=`Hi. This is a query regarding ${productName}.`;
+    const whatsappUrl=`https://wa.me/918919589615?text=${encodeURIComponent(whatsappMessage)}`;
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(link=>{link.href=whatsappUrl;});
+    productEnquiry.querySelectorAll('form').forEach(form=>{
+      const subject=form.querySelector('input[name="_subject"]');
+      if(subject){subject.value=`Website product enquiry — ${productName}`;subject.setAttribute('value',subject.value);}
+      let productField=form.querySelector('input[name="product"]');
+      if(!productField){productField=document.createElement('input');productField.type='hidden';productField.name='product';form.append(productField);}
+      productField.value=productName;productField.setAttribute('value',productName);
+    });
+    const quoteDialog=document.createElement('dialog');
+    quoteDialog.className='quote-choice-dialog';
+    quoteDialog.setAttribute('aria-labelledby','quote-choice-title');
+    const quotePanel=document.createElement('div');quotePanel.className='quote-choice-panel';
+    const quoteClose=document.createElement('button');quoteClose.type='button';quoteClose.className='quote-choice-close';quoteClose.setAttribute('aria-label','Close enquiry options');quoteClose.textContent='×';
+    const quoteKicker=document.createElement('p');quoteKicker.className='quote-choice-kicker';quoteKicker.textContent='Product enquiry';
+    const quoteTitle=document.createElement('h2');quoteTitle.id='quote-choice-title';quoteTitle.textContent='How would you like to contact us?';
+    const quoteProduct=document.createElement('p');quoteProduct.className='quote-choice-product';quoteProduct.textContent=productName;
+    const quoteActions=document.createElement('div');quoteActions.className='quote-choice-actions';
+    const whatsappChoice=document.createElement('a');whatsappChoice.className='quote-choice-option quote-choice-whatsapp';whatsappChoice.href=whatsappUrl;whatsappChoice.target='_blank';whatsappChoice.rel='noopener';whatsappChoice.innerHTML='<span><small>Fastest response</small><strong>Continue on WhatsApp</strong></span><b aria-hidden="true">↗</b>';
+    const emailChoice=document.createElement('button');emailChoice.type='button';emailChoice.className='quote-choice-option quote-choice-email';emailChoice.innerHTML='<span><small>Share application details</small><strong>Send an email enquiry</strong></span><b aria-hidden="true">↓</b>';
+    quoteActions.append(whatsappChoice,emailChoice);quotePanel.append(quoteClose,quoteKicker,quoteTitle,quoteProduct,quoteActions);quoteDialog.append(quotePanel);document.body.append(quoteDialog);
+    const closeQuoteDialog=()=>{if(quoteDialog.open)quoteDialog.close();};
+    const openQuoteDialog=event=>{event.preventDefault();quoteDialog.showModal();};
+    productHero.querySelectorAll('.hero-actions .button').forEach(button=>button.addEventListener('click',openQuoteDialog));
+    quoteClose.addEventListener('click',closeQuoteDialog);
+    quoteDialog.addEventListener('click',event=>{if(event.target===quoteDialog)closeQuoteDialog();});
+    emailChoice.addEventListener('click',()=>{closeQuoteDialog();productEnquiry.scrollIntoView({behavior:'smooth',block:'start'});window.setTimeout(()=>productEnquiry.querySelector('input,select,textarea')?.focus({preventScroll:true}),650);});
+  }
   document.querySelectorAll('[data-product-gallery]').forEach(gallery=>{
     const main=gallery.querySelector('[data-gallery-main]');
     const buttons=[...gallery.querySelectorAll('.product-gallery-thumb')];
