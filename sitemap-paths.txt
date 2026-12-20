@@ -50,3 +50,4 @@ insights/frying-oil-management.html
 products/xtendra-mithai-magic.html
 products/xtendra-bake-magic.html
 products/xtendra-dezarto.html
+insights/why-cakes-spoil-after-packing.html
