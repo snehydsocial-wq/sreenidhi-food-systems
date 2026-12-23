@@ -1,0 +1,11 @@
+/* Download brochure: the brochure's own cover, its name and one button */
+.brochure{padding:clamp(56px,7vw,96px) 24px;background:#e9eee8;display:grid;place-items:center}
+.brochure a{display:flex;align-items:center;gap:clamp(24px,5vw,64px);color:#061b3a;text-decoration:none}
+.brochure img{width:clamp(130px,17vw,220px);height:auto;border-radius:6px;box-shadow:0 18px 40px rgba(6,27,58,.22);transform:rotate(-3deg);transition:transform .35s ease}
+.brochure a:hover img{transform:rotate(0)}
+.brochure a>span{display:grid;justify-items:start;gap:16px}
+.brochure b{font-size:clamp(1.6rem,3vw,2.8rem);line-height:1.08;font-weight:600;letter-spacing:-.03em;max-width:12ch}
+.brochure small{font-size:.95rem}
+.brochure a:focus-visible{outline:3px solid #4d8500;outline-offset:10px;border-radius:8px}
+@media(max-width:520px){.brochure a{gap:20px}.brochure .button{padding-inline:16px;font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){.brochure img{transition:none}}

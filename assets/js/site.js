@@ -6,6 +6,33 @@
   if(toggle){toggle.addEventListener('click',()=>setMenu(toggle.getAttribute('aria-expanded')!=='true'));}
   if(menu){menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>setMenu(false)));}
   document.addEventListener('keydown',event=>{if(event.key==='Escape')setMenu(false);});
+  // back: to the page you came from; opened from outside, one step up instead
+  const shell=document.querySelector('.nav-shell'),isHome=/\/(index\.html)?$/.test(location.pathname)&&!/\/(segments|solutions|insights|products)\//.test(location.pathname);
+  if(shell&&!isHome){
+    const crumbs=document.querySelectorAll('.breadcrumbs a'),up=crumbs.length?crumbs[crumbs.length-1].getAttribute('href'):null;
+    const home=document.querySelector('.brand').getAttribute('href'),back=document.createElement('a');
+    back.className='site-back';back.href=up||(location.pathname.includes('/products/')?'../products.html':home);back.setAttribute('aria-label','Back to the previous page');
+    back.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back</span>';
+    let inside=false;try{inside=Boolean(document.referrer)&&new URL(document.referrer).origin===location.origin&&history.length>1;}catch(e){}
+    back.addEventListener('click',event=>{if(inside&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey){event.preventDefault();history.back();}});
+    shell.prepend(back);
+  }
+  // phones: the long footer lists open on tap; without this script they are simply open
+  document.querySelectorAll('.footer-grid').forEach(grid=>{
+    const small=window.matchMedia('(max-width:720px)'),parts=[];
+    grid.classList.add('can-fold');
+    [...grid.children].forEach(part=>{
+      const head=part.querySelector('h3');if(!head)return;
+      if(part.querySelector('a[href^="tel:"]')){part.classList.add('stays-open');return;}
+      const button=document.createElement('button');button.type='button';button.textContent=head.textContent;head.replaceChildren(button);
+      const set=open=>{part.classList.toggle('is-shut',!open);button.setAttribute('aria-expanded',String(open));button.tabIndex=small.matches?0:-1;};
+      button.addEventListener('click',()=>set(part.classList.contains('is-shut')));parts.push(set);
+    });
+    const fit=()=>parts.forEach(set=>set(!small.matches));fit();small.addEventListener('change',fit);
+  });
+  // the round and floating buttons step aside for the contact form and the footer
+  const floats=document.querySelectorAll('.floating-whatsapp,.floating-order'),ends=document.querySelectorAll('.site-footer,.contact-chapter');
+  if(floats.length&&ends.length){const near=new Set(),watch=new IntersectionObserver(list=>{list.forEach(x=>near[x.isIntersecting?'add':'delete'](x.target));floats.forEach(x=>x.classList.toggle('at-end',near.size>0));},{rootMargin:'0px 0px -90px 0px'});ends.forEach(x=>watch.observe(x));}
   document.querySelectorAll('[data-year]').forEach(node=>node.textContent=String(new Date().getFullYear()));
   const revealObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target);}});},{threshold:.12,rootMargin:'0px 0px -40px'});
   document.querySelectorAll('.reveal').forEach(node=>revealObserver.observe(node));

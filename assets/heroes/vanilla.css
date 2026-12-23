@@ -1,0 +1,103 @@
+/* The five vanilla pages. Loaded by their own extra section, after heroes.css. */
+.vn-air{position:absolute;z-index:0;overflow:visible;pointer-events:none;fill:none;stroke:#fff6d8;stroke-width:9;stroke-linecap:round;filter:blur(3px);opacity:.6;-webkit-mask-image:linear-gradient(transparent,#000 45%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 45%,#000 80%,transparent)}
+.vn-air path{animation:vn-air 3.4s ease-in-out infinite alternate}.vn-air path:nth-child(2){animation-delay:-1.3s}.vn-air path:nth-child(3){animation-delay:-2.4s}
+@keyframes vn-air{from{transform:translate(-5px,10px)}to{transform:translate(5px,-10px)}}
+/* the big food stays inside its stage, clear of the words and the button */
+.is-cast.no-pack .jar-stage{width:min(100%,610px);grid-template:minmax(0,1fr)/minmax(0,1fr)}
+.is-cast.no-pack .jar-stage img{width:100%;height:100%;max-height:none}
+@media(min-width:761px){.is-cast.no-pack .cast-food img:nth-child(3){left:14%}.is-cast.no-pack .cast-food img:nth-child(6){right:14%}}
+.vn h2{margin:0;font-size:clamp(2.2rem,4.6vw,4.4rem)}
+.vn img{max-width:100%;height:auto}
+
+/* pick a vanilla by taste */
+.vn-pick{padding:110px max(24px,calc((100vw - 1360px)/2));background:#fff;color:var(--ink)}
+.vn-pick>div{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.vn-pick a{position:relative;isolation:isolate;overflow:hidden;height:clamp(440px,64svh,560px);padding:28px 26px 26px;border-radius:28px;display:flex;flex-direction:column;color:#fff;background:radial-gradient(ellipse 90% 60% at 50% 62%,#1c5599 0,var(--ink) 90%)}
+.vn-pick .is-fruit{background:var(--green);color:var(--ink)}
+.vn-pick .is-cream{background:var(--mist);color:var(--ink)}
+.vn-pick .is-choc{background:var(--navy,#00204a)}
+.vn-pick b{font-size:clamp(1.7rem,2.3vw,2.25rem);line-height:1.02;letter-spacing:-.04em;font-weight:600}
+.vn-pick small{margin-top:10px;font-size:1.06rem;line-height:1.3}
+.vn-pick span:not(.button-arrow){position:relative;flex:1;min-height:0;display:grid;place-items:center}
+.vn-pick span img{position:relative;z-index:1;width:92%;max-height:100%;object-fit:contain;filter:drop-shadow(0 20px 18px rgba(0,8,24,.3));transition:transform .6s var(--ease)}
+.vn-pick .is-cream span img{width:128%;max-width:none}
+.vn-pick a:hover span img{transform:scale(1.07) rotate(-2deg)}
+.vn-pick .button-arrow{align-self:flex-end;width:46px;height:46px;border-radius:50%;background:var(--green);color:var(--ink);display:grid;place-items:center;font-size:1.3rem}
+.vn-pick .is-fruit .button-arrow{background:var(--ink);color:#fff}
+.vn-pick a:focus-visible{outline:3px solid var(--green-deep);outline-offset:5px}
+
+/* classic: one smell runs through every food */
+.vn-trail{overflow:hidden;padding:120px 24px 110px;background:#fff;color:var(--ink);text-align:center}
+.vn-trail>div{position:relative;width:min(100%,1320px);margin:40px auto 0;display:grid;grid-template-columns:1.15fr 1.25fr 1fr 1fr;gap:clamp(20px,4vw,70px);align-items:center}
+.vn-trail>div>img{position:relative;z-index:1;justify-self:center;width:100%;max-height:300px;object-fit:contain;filter:drop-shadow(0 20px 16px rgba(20,30,40,.2))}
+.vn-trail>div>img:nth-of-type(even){margin-top:90px}.vn-trail>div>img:nth-of-type(odd){margin-bottom:60px}
+.vn-trail svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:var(--green);stroke-width:12;stroke-linecap:round}
+.vn-trail .is-tall{display:none}
+
+/* fruit punch: vanilla and fruit come together */
+.vn-sum{overflow:hidden;min-height:100svh;padding:130px 24px 90px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(34px,7svh,80px);background:radial-gradient(ellipse 80% 60% at 50% 58%,#17498c 0,var(--ink) 78%);color:#fff;text-align:center}
+.vn-sum>div{width:min(100%,1360px);display:grid;grid-template-columns:1fr auto .85fr auto 1.15fr;gap:clamp(12px,2.6vw,44px);align-items:center}
+.vn-sum figure{margin:0;display:grid;gap:22px;justify-items:center}
+.vn-sum figure img{width:100%;height:clamp(200px,40svh,360px);object-fit:contain;filter:drop-shadow(0 24px 22px rgba(0,8,24,.5))}
+.vn-sum figcaption{font-size:clamp(1.3rem,2.1vw,2rem);font-weight:600;letter-spacing:-.035em;line-height:1.1}
+.vn-sum i{padding-bottom:50px;font-style:normal;font-weight:600;font-size:clamp(3rem,6vw,6rem);line-height:1;color:var(--green)}
+.vn-sum figure:last-child figcaption{color:var(--green)}
+
+/* sweet and creamy: the cream fills the screen */
+.vn-swirl{position:relative;isolation:isolate;overflow:hidden;height:min(100svh,980px);min-height:620px;padding:132px 24px 0;background:radial-gradient(ellipse 90% 70% at 50% 70%,#1c5599 0,var(--ink) 80%);color:#fff;text-align:center}
+.vn-swirl h2{font-size:clamp(3rem,8.4vw,8rem);line-height:.96;letter-spacing:-.055em}
+.vn-swirl img{position:absolute;z-index:-1;left:50%;top:calc(146px + 8.8vw);width:102vw;max-width:none;translate:-54% 0;transform-origin:54% 100%}
+
+/* ethyl vanillin: two foods, half a screen each */
+.vn-two{display:grid;grid-template-columns:1fr 1fr;color:var(--ink)}
+.vn-two>div{position:relative;overflow:hidden;min-height:min(100svh,940px);padding:130px 24px 60px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:20px;background:var(--mist);text-align:center}
+.vn-two>div+div{background:radial-gradient(ellipse 80% 60% at 50% 60%,#1c5599 0,var(--ink) 82%);color:#fff}
+.vn-two h2{font-size:clamp(2.8rem,6.4vw,6.2rem);letter-spacing:-.055em}
+.vn-two span{position:relative;flex:1;min-height:0;width:min(84%,560px);display:grid;place-items:center}
+.vn-two img{position:relative;z-index:1;width:100%;max-height:54svh;object-fit:contain;filter:drop-shadow(0 28px 24px rgba(0,8,24,.32))}
+
+/* who makes it */
+.vn-maker{padding:96px max(24px,calc((100vw - 1180px)/2));background:var(--paper);color:var(--ink);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,90px);align-items:center}
+.vn-maker p{margin:18px 0 0;max-width:30ch;font-size:1.18rem;line-height:1.45}
+.vn-maker img{justify-self:center;width:min(100%,460px);filter:drop-shadow(0 22px 18px rgba(20,30,40,.22))}
+.vn-maker+.hp-foods{padding-top:110px}
+
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+  .vn-trail path{stroke-dasharray:1;animation:vn-draw linear both;animation-timeline:view();animation-range:entry 45% cover 46%}
+  .vn-sum figure:first-child img{animation:vn-left linear both;animation-timeline:view();animation-range:entry 5% cover 42%}
+  .vn-sum figure:nth-of-type(2) img{animation:vn-right linear both;animation-timeline:view();animation-range:entry 5% cover 42%}
+  .vn-sum figure:last-child img{animation:vn-grow linear both;animation-timeline:view();animation-range:entry 15% cover 46%}
+  .vn-swirl img{animation:vn-rise linear both;animation-timeline:view();animation-range:entry 10% cover 50%}
+}}
+@keyframes vn-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes vn-left{from{transform:translateX(-46%) rotate(-10deg)}to{transform:none}}
+@keyframes vn-right{from{transform:translateY(-46%) rotate(14deg)}to{transform:none}}
+@keyframes vn-grow{from{transform:scale(.55)}to{transform:none}}
+@keyframes vn-rise{from{transform:translateY(16%) scale(.82)}to{transform:none}}
+
+@media(max-width:1000px){.vn-pick>div{grid-template-columns:1fr 1fr}.vn-maker{grid-template-columns:1fr}}
+@media(max-width:760px){
+  .vn-pick{padding:58px 14px 62px}.vn-pick h2{padding:0 4px}
+  .vn-pick>div{margin-top:24px;gap:10px}
+  .vn-pick a{height:262px;padding:18px 15px 14px;border-radius:22px}
+  .vn-pick b{font-size:1.45rem}.vn-pick small{margin-top:5px;font-size:.95rem}
+  .vn-pick .button-arrow{position:absolute;right:12px;bottom:12px;z-index:2;width:36px;height:36px;font-size:1.05rem}
+  .vn-pick span img{width:100%}
+  .vn-trail{padding:70px 18px 76px}
+  .vn-trail>div{margin-top:30px;grid-template-columns:1fr 1fr;gap:34px 26px}
+  .vn-trail>div>img{max-height:150px}.vn-trail>div>img:nth-of-type(n){margin:0}
+  .vn-trail .is-wide{display:none}.vn-trail .is-tall{display:block}
+  .vn-sum{justify-content:flex-start;padding:104px 16px 92px;gap:16px}
+  .vn-sum>div{grid-template-columns:1fr auto 1fr;gap:6px 8px}
+  .vn-sum figure{gap:10px}.vn-sum figure img{height:clamp(100px,17svh,150px)}
+  .vn-sum i{font-size:3rem;padding-bottom:28px}.vn-sum i:nth-of-type(2){grid-column:1/-1;padding:0}
+  .vn-sum figure:last-child{grid-column:1/-1}.vn-sum figure:last-child img{height:clamp(130px,21svh,200px)}
+  .vn-swirl{height:88svh;min-height:630px;max-height:720px;padding-top:112px}
+  .vn-swirl h2{font-size:clamp(3.2rem,17vw,4.6rem)}
+  .vn-swirl img{width:162vw;translate:-58% 0;top:auto;bottom:-6px}
+  .vn-two{grid-template-columns:1fr}
+  .vn-two>div{min-height:52svh;padding:56px 18px 44px}.vn-two>div:first-child{padding-top:104px}
+  .vn-two span{width:78%}.vn-two img{max-height:30svh}
+  .vn-maker{padding:62px 18px}.vn-maker img{width:70%}
+}
+@media(prefers-reduced-motion:reduce){.vn-air path{animation:none}.vn-pick span img{transition:none}}

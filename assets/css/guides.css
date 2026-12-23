@@ -1,0 +1,96 @@
+/* Guides page only. Loads after styles.css. The Publisher app writes the cards again each time, so pictures are added here by the guide's address, never in the cards. */
+.guides-top,.insight-index-grid,.guides-ask{--side:max(24px,calc((100vw - 1280px)/2))}
+.guides-top{padding:146px var(--side) 0;color:var(--ink)}
+.guides-top h1{margin:0;font-size:clamp(2.6rem,4.6vw,4.4rem);font-weight:600;line-height:1;letter-spacing:-.05em}
+.guides-top p{margin:12px 0 0;font-size:1.25rem;color:#43525d}
+
+.insight-index-grid{padding:34px var(--side) 110px!important;grid-template-columns:repeat(6,1fr);gap:24px}
+.insight-card,.insight-card:hover{grid-column:span 2;min-height:300px;padding:32px;border-radius:28px;background:#fff;color:var(--ink);transform:none;overflow:hidden;box-shadow:0 14px 40px rgba(6,27,58,.06);transition:box-shadow .3s,transform .3s var(--ease)}
+.insight-card:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(6,27,58,.12)}
+.insight-card:focus-visible{outline:3px solid var(--green-deep);outline-offset:5px}
+.insight-card h2{margin:0;font-size:clamp(1.6rem,2.1vw,2.05rem);font-weight:600;line-height:1.1;letter-spacing:-.04em;text-wrap:balance}
+.insight-card p,.insight-card:hover p{margin:12px 0 0;font-size:1.1rem;line-height:1.4;color:#43525d;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.insight-card span{order:4;margin-top:auto;padding-top:22px;display:flex;align-items:center;gap:12px;font-size:0;font-weight:600}
+.insight-card span::before{content:"Read";font-size:1.1rem}
+.insight-card span::after{content:"→";width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--ink);display:grid;place-items:center;font-size:1.2rem;line-height:1}
+/* a last row of one or two cards still fills the width */
+@media(min-width:1001px){
+  .insight-card:last-child:nth-child(3n+2){grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:auto auto 1fr;column-gap:40px;padding:40px 52px}
+  .insight-card:last-child:nth-child(3n+2)::after{grid-column:2;grid-row:1/4;margin:0!important}
+  .insight-card:last-child:nth-child(3n+2) span{align-self:end;justify-self:start}
+  .insight-card:last-child:nth-child(3n),.insight-card:nth-last-child(2):nth-child(3n+2){grid-column:span 3}
+}
+
+/* the newest guide is the big one */
+.insight-card:first-child,.insight-card:first-child:hover{grid-column:1/-1;min-height:430px;padding:52px;background:radial-gradient(ellipse 70% 110% at 74% 50%,#1c5599 0,#0f3a72 44%,var(--ink) 92%);color:#fff;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr;align-content:center;column-gap:40px}
+.insight-card:first-child h2{font-size:clamp(2.2rem,4.2vw,4rem);line-height:1.02;letter-spacing:-.05em;max-width:15ch}
+.insight-card:first-child p{font-size:1.3rem;color:#d5dfe8;max-width:34ch}
+.insight-card:first-child span{align-self:end;justify-self:start}
+
+/* pictures. A new guide with one of these words in its address gets that picture; any other guide is words only */
+.insight-card:is([href*="protein-bar"],[href*="cake"],[href*="muffin"],[href*="sweet"],[href*="mithai"],[href*="laddu"],[href*="ladoo"],[href*="bread"],[href*="biscuit"],[href*="cookie"],[href*="namkeen"],[href*="chapati"],[href*="-oil"],[href^="oil"],[href^="frying-oil"],[href^="understanding-food-shelf-life."],[href^="oxidation-rancidity-control."])::after{content:"";order:3;flex:1 0 190px;margin-top:20px;min-height:190px;background:var(--guide-pic) center/contain no-repeat}
+.insight-card:first-child:is([href*="protein-bar"],[href*="cake"],[href*="muffin"],[href*="sweet"],[href*="mithai"],[href*="laddu"],[href*="ladoo"],[href*="bread"],[href*="biscuit"],[href*="cookie"],[href*="namkeen"],[href*="chapati"],[href*="-oil"],[href^="oil"],[href^="frying-oil"],[href^="understanding-food-shelf-life."],[href^="oxidation-rancidity-control."]){grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.insight-card:first-child::after{grid-column:2;grid-row:1/4;margin:0!important;filter:drop-shadow(0 26px 26px rgba(0,8,24,.45))}
+.insight-card[href*="-oil"],.insight-card[href^="oil"]{--guide-pic:url(../images/guides/food-oil.webp)}
+.insight-card[href*="cake"],.insight-card[href*="muffin"]{--guide-pic:url(../images/guides/food-cake.webp)}
+.insight-card[href*="bread"]{--guide-pic:url(../images/guides/food-bread.webp)}
+.insight-card[href*="biscuit"],.insight-card[href*="cookie"]{--guide-pic:url(../images/guides/food-biscuit.webp)}
+.insight-card[href*="sweet"],.insight-card[href*="mithai"],.insight-card[href*="laddu"],.insight-card[href*="ladoo"]{--guide-pic:url(../images/guides/food-sweet.webp)}
+.insight-card[href*="namkeen"]{--guide-pic:url(../images/guides/food-namkeen.webp)}
+.insight-card[href*="chapati"]{--guide-pic:url(../images/guides/food-chapati.webp)}
+.insight-card[href="why-cakes-spoil-after-packing.html"]{--guide-pic:url(../images/guides/pair-cake.webp)}
+.insight-card[href="understanding-food-shelf-life.html"]{--guide-pic:url(../images/guides/pair-laddu.webp)}
+.insight-card[href="oxidation-rancidity-control.html"]{--guide-pic:url(../images/guides/fats.webp)}
+.insight-card[href="frying-oil-management.html"]{--guide-pic:url(../images/guides/pair-oil.webp)}
+
+.guides-ask{padding:110px var(--side);text-align:center;color:#fff;background:radial-gradient(ellipse 70% 90% at 50% 60%,#1c5599 0,#0f3a72 42%,var(--ink) 86%)}
+.guides-ask h2{margin:0;font-size:clamp(2.4rem,4.6vw,4.4rem);font-weight:600;line-height:1.02;letter-spacing:-.045em}
+.guides-ask p{margin:16px 0 0;font-size:1.25rem;color:#d5dfe8}
+.guides-ask>div{margin:36px auto 0;max-width:900px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.guides-ask>div a{padding:16px 24px;border-radius:999px;background:var(--green);color:var(--ink);font-size:1.12rem;font-weight:600;line-height:1.2;transition:transform .25s var(--ease),background .25s}
+.guides-ask>div a:hover{transform:translateY(-3px);background:#93e01a}
+.guides-ask a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.guides-ask .guides-direct{margin-top:34px;font-size:1.05rem;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px}
+.guides-direct a{border-bottom:1px solid #7f9bb9}
+
+@media(max-width:1000px){
+  .insight-card,.insight-card:hover{grid-column:span 3}
+}
+@media(min-width:761px) and (max-width:1000px){.insight-card:last-child:nth-child(2n){grid-column:1/-1}}
+@media(max-width:760px){
+  .guides-top,.insight-index-grid,.guides-ask{--side:18px}
+  .guides-top{padding-top:108px}
+  .insight-index-grid{padding:24px 18px 70px!important;gap:16px}
+  .insight-card,.insight-card:hover,.insight-card:nth-child(n){grid-column:1/-1;min-height:0;padding:26px 24px}
+  .insight-card:first-child,.insight-card:first-child:hover{display:flex;min-height:0;padding:30px 24px}
+  .insight-card:first-child h2{font-size:2.2rem}.insight-card:first-child p{font-size:1.15rem}
+  .insight-card:is([href])::after{flex-basis:170px!important;min-height:170px!important}
+  .insight-card:first-child::after{margin-top:20px!important}.insight-card:first-child span{align-self:flex-start}
+  .guides-ask{padding:76px 18px 92px}
+  .guides-ask>div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .guides-ask>div a{padding:16px 8px;font-size:1.02rem;border-radius:18px;display:grid;place-items:center}
+}
+@media(prefers-reduced-motion:reduce){.insight-card,.insight-card:hover,.guides-ask>div a{transition:none;transform:none}}
+
+.insight-card[href*="-sev-"]{--guide-pic:url(../images/guides/food-namkeen.webp)}
+.insight-card[href*="protein-bar"]{--guide-pic:url(../images/guides/food-bar.webp)}
+/* space, 24 December: the owner wants room around everything */
+.guides-top{padding-top:176px}.guides-top p{margin-top:18px}
+.insight-index-grid{padding-top:60px!important;padding-bottom:140px!important;gap:36px}
+.insight-card,.insight-card:hover{padding:40px}
+.insight-card:first-child,.insight-card:first-child:hover{padding:72px}
+/* one question and one picture on each card; the short answer shows only on the newest */
+.insight-card:not(:first-child) p{display:none}
+.insight-card:not(:first-child)::after{margin-top:34px}
+.insight-card:first-child p{margin-top:26px;-webkit-line-clamp:3}
+.guides-ask{padding-top:130px;padding-bottom:130px}
+.insight-card[href="why-namkeen-smells-old.html"]{--guide-pic:url(../heroes/namkeen-pouch.webp)}
+.insight-card[href="how-to-keep-biscuits-crispy.html"]{--guide-pic:url(../heroes/stack-good.webp)}
+.insight-card[href="how-to-make-less-sugar-sweets.html"]{--guide-pic:url(../solutions/sugar.webp)}
+.insight-card[href="why-ladoo-gets-fungus.html"]{--guide-pic:url(../sections/laddu-mold.webp)}
+.insight-card[href="which-indian-sweets-spoil-first.html"]{--guide-pic:url(../jar/food/kalakand-l.webp)}
+.insight-card[href="why-eggless-cake-is-flat-and-dense.html"]{--guide-pic:url(../heroes/cake-bad.webp)}
+.insight-card[href="is-dark-frying-oil-bad.html"]{--guide-pic:url(../heroes/frysol-dark.webp)}
+.insight-card[href="why-pakoda-and-sev-turn-oily.html"]{--guide-pic:url(../jar/food/onion-pakora-l.webp)}
+.insight-card[href="sugar-free-or-no-added-sugar-label.html"]::after{content:"";order:3;flex:1 0 190px;margin-top:34px;min-height:190px;background:url(../jar/food/nutri-bar-l.webp) center/contain no-repeat}
+@media(max-width:760px){.guides-top{padding-top:124px}.insight-index-grid{padding-top:36px!important;padding-bottom:88px!important;gap:22px}.insight-card,.insight-card:hover,.insight-card:nth-child(n){padding:32px 28px}.insight-card:first-child,.insight-card:first-child:hover{padding:40px 28px}.guides-ask{padding:92px 18px 104px}}

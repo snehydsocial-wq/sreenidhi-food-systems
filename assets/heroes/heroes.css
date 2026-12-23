@@ -1,0 +1,120 @@
+/* Hero product pages. Loads after styles.css, jar-pages.css and bake-magic/page.css. */
+[id=work]{scroll-margin-top:0}
+
+/* two foods, one difference; scrolling moves it */
+.hp-scene{background:var(--ink);color:var(--white)}
+.hp-pin{min-height:100svh;padding:132px 24px 28px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:20px;text-align:center;background:radial-gradient(ellipse 80% 60% at 50% 56%,#17498c 0,var(--ink) 76%)}
+.hp-scene.is-live{height:340vh}
+.hp-scene.is-live .hp-pin{position:sticky;top:0;height:100svh;min-height:0;overflow:hidden}
+.hp-scene h2{margin:0;font-size:clamp(2.1rem,min(4.8vw,8svh),4.6rem);min-height:1.02em}
+.hp-pair{flex:1;min-height:0;width:min(100%,1320px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,6vw,110px);align-items:center}
+.hp-pair figure{margin:0;display:grid;justify-items:center;gap:26px;min-width:0}
+.hp-pic{position:relative;width:min(100%,calc(46svh*var(--r)));aspect-ratio:var(--r)}
+.hp-pic>img{position:absolute;left:50%;bottom:0;width:100%;height:auto;max-height:100%;object-fit:contain;object-position:50% 100%;translate:-50% 0;transform-origin:50% 100%;filter:drop-shadow(0 24px 24px rgba(0,8,24,.42))}
+.has-pack .hp-pic::before{content:"";position:absolute;inset:-16%;z-index:0;border-radius:50%;background:radial-gradient(closest-side,rgba(123,203,0,.32),rgba(123,203,0,0))}
+.hp-pic>[data-out]{opacity:0}
+.hp-pic>.is-cube{left:auto;width:25%;translate:none;filter:drop-shadow(0 8px 8px rgba(0,8,24,.35))}
+.is-trio>img{width:47%;max-height:none}.is-trio>.is-a{left:26%;bottom:0}.is-trio>.is-b{left:50%;bottom:38%}.is-trio>.is-c{left:75%;bottom:-3%}
+.hp-smell{position:absolute;left:103%;bottom:40%;width:34%;overflow:visible}
+.hp-smell path{animation:hp-smell 2.4s ease-in-out infinite alternate}
+.hp-pair.is-long{grid-template-columns:1fr;gap:min(8svh,72px);align-content:center}.is-long .hp-pic{width:min(100%,1080px)}.is-long .hp-mini{right:-3%;top:auto;bottom:-10%;width:clamp(76px,9vw,130px)}.is-long figure{gap:18px}.is-long .has-pack .hp-pic::before{inset:-60% 0}
+@keyframes hp-smell{from{transform:translateY(8px)}to{transform:translateY(-8px)}}
+.hp-mini{position:absolute;z-index:2;right:-5%;top:-15%;width:min(27%,150px);transform:rotate(6deg);filter:drop-shadow(0 12px 14px rgba(0,8,24,.55))}
+.hp-mini img{width:100%;height:auto}
+.hp-pair figcaption{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:12px;line-height:1.05}
+.hp-pair figcaption svg{flex:none;width:clamp(30px,3.4vw,50px);height:auto}
+.hp-pair b{font-size:clamp(1.4rem,2.9vw,2.7rem);font-weight:600;letter-spacing:-.04em}
+.is-good figcaption{color:var(--green)}.is-bad figcaption{color:#ff8a80}
+.hp-pin>.bm-small{max-width:70ch}
+
+/* one figure from the maker */
+.hp-fact{padding:110px max(24px,calc((100vw - 1180px)/2));background:var(--green);color:var(--ink)}
+.hp-fact p{margin:0}
+.hp-fact b{display:block;font-size:clamp(5rem,15vw,14rem);line-height:.86;letter-spacing:-.065em;font-weight:600}
+.hp-fact span{display:block;margin-top:24px;max-width:20ch;font-size:clamp(1.7rem,3.6vw,3.3rem);line-height:1.04;letter-spacing:-.04em;font-weight:600}
+.hp-fact .bm-small{margin-top:26px;max-width:62ch;color:#1d3300}
+
+/* foods it is made for */
+.hp-foods{padding:110px max(24px,calc((100vw - 1320px)/2));background:#fff;color:var(--ink)}
+.hp-foods h2,.hp-doors h2{margin:0;font-size:clamp(2.2rem,4vw,3.9rem)}
+.hp-foods ul{list-style:none;margin:54px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:26px clamp(14px,2.4vw,36px)}
+.hp-foods li,.hp-foods a{display:grid;justify-items:center;gap:18px;text-align:center}
+.hp-foods img{width:100%;height:clamp(120px,14vw,190px);object-fit:contain;filter:drop-shadow(0 16px 14px rgba(20,30,40,.18));transition:transform .5s var(--ease)}
+.hp-foods li:hover img{transform:translateY(-8px) rotate(-2deg)}
+.hp-foods b{font-size:1.15rem;font-weight:600;line-height:1.2;letter-spacing:-.02em}
+.hp-foods a b{border-bottom:2px solid var(--green)}
+.bm-slides.is-three>div{grid-template-columns:repeat(3,1fr)}
+.hp-foods+.bm-slides{padding-top:0}
+
+/* picture doors to the next use */
+.hp-doors{padding:110px max(24px,calc((100vw - 1320px)/2));background:var(--mist);color:var(--ink)}
+.hp-doors>div{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.hp-doors a{position:relative;overflow:hidden;min-height:340px;padding:32px;border-radius:28px;background:radial-gradient(ellipse 80% 90% at 80% 60%,#1c5599 0,var(--ink) 78%);color:#fff;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.hp-doors img{position:absolute;right:4%;bottom:6%;width:46%;height:80%;object-fit:contain;transition:transform .6s var(--ease)}
+.hp-doors a:hover img{transform:scale(1.06)}
+.hp-doors b{position:relative;max-width:9ch;font-size:clamp(1.8rem,2.9vw,2.8rem);line-height:1.02;letter-spacing:-.04em;font-weight:600}
+.hp-doors .button-arrow{width:46px;height:46px;border-radius:50%;background:var(--green);color:var(--ink);display:grid;place-items:center;font-size:1.3rem}
+.hp-doors.is-one>div{grid-template-columns:1fr}
+.hp-doors.is-one a{min-height:300px}.hp-doors.is-one b{max-width:14ch}.hp-doors.is-one img{width:34%}
+.hp-foods a:focus-visible,.hp-doors a:focus-visible{outline:3px solid var(--green-deep);outline-offset:6px}
+
+.bm-picks.is-three{display:grid;grid-template-columns:repeat(3,1fr)}.bm-picks.is-three span{padding-inline:6px;text-align:center}
+.hp-pack{display:block;width:auto;height:clamp(300px,52svh,470px);margin:0 auto 0 8%;object-fit:contain;filter:drop-shadow(0 34px 30px rgba(0,8,24,.5))}
+
+/* the oil filter opens on its own photo */
+.hp-photo{position:relative;isolation:isolate;overflow:hidden;min-height:max(660px,100svh);display:flex;align-items:center;background:#fff;color:var(--ink)}
+.hp-photo picture{position:absolute;inset:0;z-index:-1}
+.hp-photo picture img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hp-photo>div{width:min(1280px,100%);margin:auto;padding:130px 24px 150px}
+.hp-photo h1{margin:0;font-weight:600;font-size:clamp(2.9rem,min(6.4vw,12svh),6.6rem);line-height:.98;letter-spacing:-.055em}
+.hp-photo h1 small{display:block;margin-bottom:16px;font-size:1.05rem;letter-spacing:0;line-height:1.3;color:var(--green-deep)}
+.hp-photo .line{display:block}
+.hp-photo p{margin:20px 0 28px;font-size:clamp(1.15rem,1.6vw,1.45rem)}
+.hp-photo>div>small{display:block;margin-top:22px;max-width:36ch;font-size:.95rem;line-height:1.45;color:#3d4c58}
+
+@media(max-width:1000px){.bm-slides.is-three>div{grid-template-columns:1fr}.hp-foods ul{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){
+  .hp-pin{padding:104px 16px 86px;gap:12px}
+  .hp-scene h2{font-size:clamp(2rem,9vw,2.7rem)}
+  .hp-pair{grid-template-columns:1fr;gap:min(5svh,44px);align-content:center}
+  .hp-pair figure{gap:10px}
+  .hp-pic{width:min(76%,calc(21svh*var(--r)))}.is-long .hp-pic{width:100%}.is-long .hp-mini{bottom:70%;right:0}
+  .hp-pair b{font-size:1.5rem}.hp-pair figcaption svg{width:30px}
+  .hp-mini{right:-12%;top:-8%;width:min(27%,84px)}
+  .hp-smell{width:36%;left:102%;bottom:44%}
+  .hp-fact,.hp-foods,.hp-doors{padding:64px 18px}
+  .hp-foods ul{grid-template-columns:1fr 1fr;margin-top:30px;gap:30px 16px}.hp-foods img{height:120px}
+  .hp-doors>div{grid-template-columns:1fr;gap:14px;margin-top:26px}
+  .hp-doors a,.hp-doors.is-one a{min-height:230px;padding:24px;border-radius:22px}.hp-doors.is-one img{width:46%}
+  .hp-pack{height:300px;margin:0 auto}
+  .hp-photo{min-height:0;display:block}
+  .hp-photo>div{padding:112px 18px 0}
+  .hp-photo picture{position:static;display:block;margin-top:-6px}
+  .hp-photo{display:flex;flex-direction:column-reverse}.hp-photo picture img{height:auto}
+}
+@media(min-width:761px) and (max-height:760px){.hp-pin{padding-top:118px;gap:12px}.hp-pic{width:min(100%,calc(40svh*var(--r)))}.hp-pair figure{gap:14px}}
+@media(prefers-reduced-motion:reduce){.hp-smell path{animation:none}.hp-foods img,.hp-doors img{transition:none}}
+
+/* products without a 3D pack: the pack picture (or one big food) with foods floating round it */
+.is-cast .jar-stage img{height:92%;filter:drop-shadow(0 40px 34px rgba(0,6,18,.55));animation:cast-pack 5.4s ease-in-out infinite alternate}
+.is-cast.no-pack .jar-stage{width:min(100%,680px)}.is-cast.no-pack .jar-stage img{width:100%;height:auto;max-height:100%}
+.cast-food{position:absolute;inset:0;z-index:0;pointer-events:none}
+.cast-food img{position:absolute;width:clamp(120px,14.5vw,230px);height:clamp(110px,13vw,205px);object-fit:contain;filter:drop-shadow(0 22px 20px rgba(0,6,18,.5));animation:cast-food 4.6s ease-in-out infinite alternate}
+.cast-food img:nth-child(1){left:13%;top:25%}.cast-food img:nth-child(2){left:5%;top:47%;animation-delay:-1.7s}.cast-food img:nth-child(3){left:20%;top:66%;animation-delay:-3.1s}
+.cast-food img:nth-child(4){right:13%;top:25%;animation-delay:-2.4s}.cast-food img:nth-child(5){right:5%;top:47%;animation-delay:-.8s}.cast-food img:nth-child(6){right:20%;top:66%;animation-delay:-3.8s}
+@keyframes cast-food{from{transform:translateY(9px) rotate(-3deg)}to{transform:translateY(-9px) rotate(3deg)}}
+@keyframes cast-pack{from{transform:translateY(6px)}to{transform:translateY(-8px)}}
+@media(max-width:760px){.cast-food img{width:27vw;height:24vw}.cast-food img:nth-child(1){left:-3%;top:35%}.cast-food img:nth-child(2){left:-9%;top:50%}.cast-food img:nth-child(3){left:-2%;top:64%}.cast-food img:nth-child(4){right:-3%;top:35%}.cast-food img:nth-child(5){right:-9%;top:50%}.cast-food img:nth-child(6){right:-2%;top:64%}}
+@media(prefers-reduced-motion:reduce){.cast-food img,.is-cast .jar-stage img{animation:none}}
+
+/* the old food still looks dull when motion is off; long door words stay clear of the pack */
+.hp-scene:not(.is-live) [data-dull]{filter:saturate(.6) brightness(.84)}
+@media(max-width:720px){.hp-doors b{max-width:8ch}}
+
+/* a tall pack picture stays inside the first screen */
+.is-cast .jar-stage{grid-template-rows:minmax(0,1fr)}.is-cast .jar-stage img{min-height:0}
+/* pages that only show a product */
+.hp-ask{padding:clamp(80px,10vw,140px) 24px;text-align:center;color:#fff;background:radial-gradient(ellipse 60% 80% at 50% 60%,#1c5599 0,#0f3a72 45%,var(--ink) 100%)}.hp-ask h2{margin:0;font-size:clamp(2.4rem,4.6vw,4.4rem)}.hp-ask p{margin:16px 0 30px;font-size:1.2rem;color:#dbe6f2}
+/* still packs with food around them stay in the grid; only the 3D packs' stand-in picture is pinned to the middle (jar-pages.css) */
+.is-cast .jar-stage img{position:static;transform:none}
+@media(min-width:761px){.is-cast.no-pack .jar-note{max-width:200px}}

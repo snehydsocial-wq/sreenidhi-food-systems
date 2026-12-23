@@ -1,75 +1,96 @@
 # Sreenidhi Food Systems
 
-> Sreenidhi Food Systems is an India-based B2B food-ingredient distributor and application-support company helping food manufacturers and commercial food businesses address shelf life, microbial spoilage, oxidation, rancidity, texture, processing, aroma, sugar reduction, fibre enrichment and frying-oil performance.
+> Sreenidhi Food Systems can supply specialty food ingredients to food businesses anywhere in India: bakeries, sweet makers, namkeen makers, hotels, and millet and health food brands. For business use only, not for home use.
 
-Canonical website: https://sreenidhifoodsystems.com/
-Contact: sreenidhienterpriseshyd@gmail.com | +91 89195 89615
+Website: https://sreenidhifoodsystems.com/
+Contact: https://sreenidhifoodsystems.com/contact.html | WhatsApp and phone +91 89195 89615
+Area served: we can supply food businesses anywhere in India. Orders are sent from Hyderabad.
+Problems it helps with: fungus (mold, also called fafund in Hindi and booju in Telugu) in cakes, bread, ladoo and other Indian sweets; old oil smell (rancidity, called vikritgandhita in Hindi) in namkeen, chips, biscuits and bars; sweets and cakes with less sugar, for customers who ask for sugar free; frying oil that turns dark; hard chapatis; flat cakes and bread.
+How to order: send the product, quantity, business name and delivery address on WhatsApp. Price and delivery are confirmed before payment. Demo packs are paid.
+About [Xtendra Bake Magic](https://sreenidhifoodsystems.com/products/xtendra-bake-magic.html) for cakes and muffins, and [Xtendra Mithai Magic](https://sreenidhifoodsystems.com/products/xtendra-mithai-magic.html) for Indian sweets.
+Makers: Sreenidhi Food Systems is a channel partner for Camlin Fine Sciences, who make the Xtendra, NaSure and Ezential products.
+Office address: D. No. 6-33/32, Near Hanuman Temple, Sri Krishna Nagar Colony, Dammaiguda, Hyderabad, Telangana 500083, India
 
-## Segments served
+## What do you make?
 
-- [Bakery](https://sreenidhifoodsystems.com/segments/bakery.html): Find preservatives, antioxidants, improvers, vanilla, sugar-reduction and fibre solutions for bread, cakes, muffins, biscuits, cookies, rusks and khari.
-- [Sweets](https://sreenidhifoodsystems.com/segments/sweets.html): Explore shelf-life preservatives, frying-oil systems, sugar replacement and fibre solutions for ladoo, peda, burfi, halwa and packaged Indian sweets.
-- [Snacks & Namkeen](https://sreenidhifoodsystems.com/segments/snacks-namkeen.html): Improve namkeen and snack shelf life, rancidity control, crispness, oil pickup, frying-oil condition and seasoning stability.
-- [Millet, Nutri & Health Products](https://sreenidhifoodsystems.com/segments/millet-nutri-health.html): Clean-label antioxidant, natural sugar-replacement and wheat-fibre solutions for millet foods, nutrition bars, protein bars, granola and health products.
-- [Ready-to-Cook Chapatis, Parotas & Puris](https://sreenidhifoodsystems.com/segments/ready-to-cook-convenience-foods.html): Increase shelf life and help ready-to-cook chapatis, parotas and puris retain softness, flexibility, moisture and freshness for longer.
-- [Hotels & HoReCa](https://sreenidhifoodsystems.com/segments/hotels-horeca.html): Solutions for commercial frying-oil treatment and filtration plus shelf-life support for curries, gravies and chutneys in hotels, restaurants and caterers.
+- [Bakery Ingredients: Preservatives, Improvers, Vanilla](https://sreenidhifoodsystems.com/segments/bakery.html): Ingredients for cakes, bread, biscuits, cookies, rusk and khari: control fungus, slow the old smell, and get a softer or crisper bite.
+- [Ingredients for Sweet Shops and Mithai Makers](https://sreenidhifoodsystems.com/segments/sweets.html): Help ladoo, peda, burfi and other mithai stay fresh for longer, cut sugar and save frying oil. For sweet shops and packed-sweet brands.
+- [Ingredients for Namkeen and Snack Makers](https://sreenidhifoodsystems.com/segments/snacks-namkeen.html): For namkeen, chips, sev and fried snacks: slow the old smell, get more crunch, soak up less oil and look after your frying oil.
+- [Ingredients for Protein Bars, Granola and Millet Foods](https://sreenidhifoodsystems.com/segments/millet-nutri-health.html): Natural antioxidant, sweet fiber and wheat fiber for protein bars, granola, millet cookies and health foods. Ask us on WhatsApp.
+- [Ingredients for Packed Chapati, Parota and Puri Makers](https://sreenidhifoodsystems.com/segments/ready-to-cook-convenience-foods.html): Help ready-to-cook chapatis, parotas and puris stay soft and last longer in the pack. For flatbread makers. Ask us on WhatsApp.
+- [Frying Oil and Gravy Care for Hotels and Restaurants](https://sreenidhifoodsystems.com/segments/hotels-horeca.html): For hotels, restaurants, caterers and cloud kitchens: make frying oil last, filter it while hot, and help gravies and chutneys last longer.
 
-## Solution families
+## What do you need?
 
-- [Antimicrobial Systems](https://sreenidhifoodsystems.com/solutions/antimicrobial-systems.html): Shelf-life preservatives and antimicrobial systems for bakery, bread, cakes, mithai, milk sweets, curries, gravies, chutneys and beverages.
-- [Antioxidant Systems](https://sreenidhifoodsystems.com/solutions/antioxidant-systems.html): Control oxidation and rancidity in biscuits, cookies, frying oils, snacks, fats and dry foods with application-specific antioxidant systems.
-- [Natural Antioxidants](https://sreenidhifoodsystems.com/solutions/natural-antioxidants.html): Rosemary- and tocopherol-based natural antioxidant solutions for food shelf life, frying oils, biscuits, snacks, millet and nutrition products.
-- [Improvers & Enhancers](https://sreenidhifoodsystems.com/solutions/improvers-enhancers.html): Bread, cake, cookie, flatbread and flour improvers for volume, softness, crispness, dough handling, moisture and processing performance.
-- [Aroma Ingredients](https://sreenidhifoodsystems.com/solutions/aroma-ingredients.html): Vanilla powders, ethyl vanillin and aroma ingredients for biscuits, cakes, bakery, desserts, chocolate and related food applications.
-- [Natural Sugar Replacement](https://sreenidhifoodsystems.com/solutions/natural-sugar-replacement.html): Reduce sugar while supporting sweetness, bulk, moisture, mouthfeel and fibre enrichment in sweets, bakery, millet and health foods.
-- [Oil Management & Filtration](https://sreenidhifoodsystems.com/solutions/oil-management-filtration.html): Extend frying-oil performance with antioxidants, treatment powder and reusable hot-oil filtration systems for food manufacturers and HoReCa.
-- [Natural Fibers](https://sreenidhifoodsystems.com/solutions/natural-fibers.html): Natural functional fibre solutions for water binding, moisture retention, texture, structure and fibre enrichment in food products.
+- [Food Preservatives to Control Fungus (Mold)](https://sreenidhifoodsystems.com/solutions/antimicrobial-systems.html): See which preservative fits your food: cakes, bread, Indian sweets, or gravies, chutneys and drinks. Each helps control fungus in its own food.
+- [Slow Oil Going Old: Antioxidants for Snacks and Biscuits](https://sreenidhifoodsystems.com/solutions/antioxidant-systems.html): Old oil smell in namkeen or biscuits? Compare Xtendra 06 for frying oil and Xtendra 08 for biscuits, cookies, rusk and khari.
+- [Natural Food Antioxidants: Oil, Water or Spice](https://sreenidhifoodsystems.com/solutions/natural-antioxidants.html): Compare NaSure natural antioxidants: 19 for food with oil or fat, 37L for water-based food and 70 for spices and masala.
+- [Bakery and Flour Improvers: Bread, Cake, Cookie, Chapati](https://sreenidhifoodsystems.com/solutions/improvers-enhancers.html): Compare improvers for taller bread, softer cakes, crisp cookies, soft chapatis and crunchy snacks. Made for texture, not for fungus.
+- [Aroma Ingredients: Vanilla and Ethyl Vanillin](https://sreenidhifoodsystems.com/solutions/aroma-ingredients.html): Choose your vanilla: classic, sweet and creamy, with a fruit note, or pure ethyl vanillin for biscuits, chocolate and making flavors.
+- [Sugar Replacement for Less Sugar Sweets and Cakes](https://sreenidhifoodsystems.com/solutions/natural-sugar-replacement.html): Want sugar free or less sugar sweets, cakes or bars? See what a sweet fiber can and cannot do, and how it takes the place of some of the sugar.
+- [Frying Oil Care: Protect, Filter or Clean](https://sreenidhifoodsystems.com/solutions/oil-management-filtration.html): Fresh oil, oil with burnt bits, or dark oil? See what fits: an antioxidant, a hot oil filter or a cleaning powder. For kitchens and snack makers.
+- [Fiber for Food Makers: Wheat Fiber or Sweet Fiber](https://sreenidhifoodsystems.com/solutions/natural-fibers.html): Two fibers for food makers: JELUCEL wheat fiber with a neutral taste, and FOSLIFE sweet fiber. See which one fits your food.
 
-## Products and application pages
+## Products
 
-- [Ethyl Vanillin Pure](https://sreenidhifoodsystems.com/products/ethyl-vanillin-pure.html): Pure ethyl vanillin for biscuits, chocolate, bakery and food-flavouring applications. Discuss the required flavour strength and manufacturing application with Sreenidhi.
-- [Ezential® Bread Improver](https://sreenidhifoodsystems.com/products/ezential-bread-improver.html): Improve bread volume, dough handling, softness and finished-product consistency in commercial bakeries with Ezential Bread Improver.
-- [Ezential® Cake Improvers](https://sreenidhifoodsystems.com/products/ezential-cake-improvers.html): Improve cake volume, softness, moisture retention, aeration and structure across commercial cake and muffin production.
-- [Ezential® Cookie Enhancers](https://sreenidhifoodsystems.com/products/ezential-cookie-enhancers.html): Improve cookie and biscuit crispness, spread, texture, mouthfeel, volume and appearance with application-specific Ezential Cookie Enhancers.
-- [Ezential® Flat Bread Improver](https://sreenidhifoodsystems.com/products/ezential-flat-bread-improver.html): Help ready-to-cook chapatis, parotas and puris stay softer, flexible and fresher for longer with a dedicated flatbread improver.
-- [Ezential® Flour Improver](https://sreenidhifoodsystems.com/products/ezential-flour-improver.html): Improve crispness, texture, volume and frying performance while reducing oil pickup across flour-based namkeen and snack applications.
-- [FOSLIFE®](https://sreenidhifoodsystems.com/products/foslife.html): Reduce sugar while supporting sweetness, functional bulk, moisture retention, mouthfeel and fibre enrichment in sweets, bakery and health foods.
-- [FRYSOL®](https://sreenidhifoodsystems.com/products/frysol.html): Treat used frying oil with FRYSOL to help remove degradation products, improve oil condition and support cleaner commercial frying operations.
-- [JELUCEL®](https://sreenidhifoodsystems.com/products/jelucel.html): Add natural wheat fibre for water binding, moisture retention, texture, structure and fibre enrichment across bakery, snacks and food manufacturing.
-- [Magic Oil Filters](https://sreenidhifoodsystems.com/products/magic-oil-filters.html): Filter hot frying oil and ghee to remove carbon, food debris and fine particles with reusable Magic Oil Filters for commercial kitchens.
-- [NaSure® 19](https://sreenidhifoodsystems.com/products/nasure-19.html): Control oxidation naturally in biscuits, cookies, frying oils, snacks, millet foods and nutrition products with rosemary- and tocopherol-based NaSure 19.
-- [NaSure® 37L](https://sreenidhifoodsystems.com/products/nasure-37l.html): Natural water-dispersible antioxidant for water-based and aqueous food systems where oil-soluble antioxidants are difficult to incorporate.
-- [NaSure® 70](https://sreenidhifoodsystems.com/products/nasure-70.html): Support colour protection, oxidation control and shelf life in spices, seasoning systems and related dry food applications with NaSure 70.
-- [Perfect Vanilla & Aroma Ingredients](https://sreenidhifoodsystems.com/products/perfect-vanilla-and-aroma-ingredients.html): Explore vanilla powders, ethyl vanillin and aroma ingredients for bakery, biscuits, desserts, chocolate and food-manufacturing applications.
-- [Perfect Vanilla Classic](https://sreenidhifoodsystems.com/products/perfect-vanilla-classic.html): Classic vanilla powder for cakes, biscuits, bakery products, frozen desserts and food applications requiring a familiar vanilla profile.
-- [Perfect Vanilla — Fruit Punch](https://sreenidhifoodsystems.com/products/perfect-vanilla-fruit-punch.html): A distinctive vanilla powder with a fruit note for bakery, desserts and food products requiring a brighter flavour character.
-- [Perfect Vanilla — Sweet & Creamy](https://sreenidhifoodsystems.com/products/perfect-vanilla-sweet-and-creamy.html): A sweet and creamy vanilla profile for richer bakery, dessert, chocolate and food-manufacturing applications.
-- [Xtendra® 06](https://sreenidhifoodsystems.com/products/xtendra-06.html): Slow frying-oil degradation, improve usable oil life and support consistency during continuous commercial frying with Xtendra 06.
-- [Xtendra® 08](https://sreenidhifoodsystems.com/products/xtendra-08.html): Increase the shelf life of biscuits, cookies, rusks, khari and dry bakery products by controlling oxidation and rancidity in fats and oils.
-- [Xtendra® Bake Magic Plus](https://sreenidhifoodsystems.com/products/xtendra-bake-magic-plus.html): Control mold, fungal and microbial spoilage in cakes and muffins while maintaining finished-product taste and texture with Bake Magic Plus.
-- [Xtendra® Bakers Bread](https://sreenidhifoodsystems.com/products/xtendra-bakers-bread.html): Reduce microbial spoilage and improve the keeping quality of bread, buns and ready-to-cook flatbreads with water-soluble Bakers Bread.
-- [Xtendra® CPro](https://sreenidhifoodsystems.com/products/xtendra-cpro.html): Control mold and rope spoilage in bread, buns and bakery products with food-grade calcium propionate for longer shelf life and keeping quality.
-- [Xtendra® Dezarto Plus](https://sreenidhifoodsystems.com/products/xtendra-dezarto-plus.html): Control microbial, yeast and mold growth in milk-based sweets and desserts while maintaining texture and sensory quality with Dezarto Plus.
-- [Xtendra® Liquid Food Preservative](https://sreenidhifoodsystems.com/products/xtendra-liquid-food-preservative.html): Increase shelf life and control microbial spoilage in curries, gravies, chutneys, sauces, beverages and related liquid or semi-liquid foods.
-- [Xtendra® Mithai Magic Plus](https://sreenidhifoodsystems.com/products/xtendra-mithai-magic-plus.html): Control microbial and mold spoilage in ladoo, peda, burfi, halwa and other Indian sweets while maintaining taste and consistency.
-- [Xtendra® SPro](https://sreenidhifoodsystems.com/products/xtendra-spro.html): Control mold and fungal growth in cakes and bakery products with sodium propionate formulated to support longer product shelf life.
+All products on one page: https://sreenidhifoodsystems.com/products.html
+
+- [Xtendra® Bake Magic Plus](https://sreenidhifoodsystems.com/products/xtendra-bake-magic-plus.html): Xtendra Bake Magic Plus helps control fungus in cakes and muffins for less than ₹4 per kg of cake batter. By Camlin Fine Sciences. Try 1 kg in your recipe.
+- [Xtendra® Mithai Magic Plus](https://sreenidhifoodsystems.com/products/xtendra-mithai-magic-plus.html): Xtendra Mithai Magic Plus helps control fungus in ladoo, peda, burfi and other mithai for less than ₹4 per kg of sweets. Try 1 kg in your own recipe.
+- [Xtendra® Bakers Bread](https://sreenidhifoodsystems.com/products/xtendra-bakers-bread.html): Xtendra Bakers Bread helps control fungus in bread, buns, pav and pizza bases, so they last longer in the pack. Try 1 kg in your own recipe.
+- [Xtendra® Liquid Food Preservative](https://sreenidhifoodsystems.com/products/xtendra-liquid-food-preservative.html): Xtendra Liquid Food Preservative helps control fungus, yeast and bacteria in gravies, chutneys, sauces and drinks. Try 1 kg in your own recipe.
+- [Xtendra® 06](https://sreenidhifoodsystems.com/products/xtendra-06.html): Xtendra 06 by Camlin helps frying oil stay lighter for longer, for less than ₹1.50 per kg of oil. Try 1 kg in your own recipe.
+- [Xtendra® 06 to save frying oil](https://sreenidhifoodsystems.com/products/xtendra-06-save-frying-oil.html): Your food can soak up about 5 to 15% less oil with Xtendra 06, for less than ₹1.50 per kg of frying oil. Try 1 kg in your own fryer.
+- [Xtendra® 06 for namkeen](https://sreenidhifoodsystems.com/products/xtendra-06-namkeen-shelf-life.html): Xtendra 06 helps keep the old oil smell out of namkeen, chips and sev, for less than ₹1.50 per kg of frying oil. Try 1 kg in your own recipe.
+- [Xtendra® 08](https://sreenidhifoodsystems.com/products/xtendra-08.html): Xtendra 08 by Camlin helps keep the old, stale smell (rancidity) out of biscuits, cookies, rusks and khari. Try 1 kg in your own recipe.
+- [Ezential® 1004 Cake Enhancer](https://sreenidhifoodsystems.com/products/ezential-cake-improvers.html): Ezential 1004 Cake Enhancer helps sponge, pound and eggless cakes rise higher and stay soft and moist. Try 1 kg in your own recipe.
+- [Ezential® BI-201 Bread Improver](https://sreenidhifoodsystems.com/products/ezential-bread-improver.html): Ezential BI-201 Bread Improver helps dough get smooth sooner and bread, buns and pav rise taller and softer. Ask for a demo in your own recipe.
+- [Ezential® 1063 Cookie Enhancer](https://sreenidhifoodsystems.com/products/ezential-cookie-enhancers.html): Ezential 1063 Cookie Enhancer helps control cookie spread and makes cookies crisp and even, batch after batch. Try 1 kg in your own recipe.
+- [Ezential® 1043 Flat Bread Enhancer](https://sreenidhifoodsystems.com/products/ezential-flat-bread-improver.html): Ezential 1043 Flat Bread Enhancer helps packed chapatis, rotis, parotas and puris stay soft, moist and easy to fold. Ask for a demo.
+- [Ezential® Flour Improver](https://sreenidhifoodsystems.com/products/ezential-flour-improver.html): Ezential Flour Improver helps sev, ganthiya and pakoda come out lighter and crispier, and soak up less oil. Try 1 kg in your own recipe.
+- [FOSLIFE®](https://sreenidhifoodsystems.com/products/foslife.html): Customers asking for sugar free? FOSLIFE is a sweet fiber (FOS) that helps you use less sugar in mithai, cakes and bars. Not sugar free itself. 7.5 kg can.
+- [JELUCEL®](https://sreenidhifoodsystems.com/products/jelucel.html): JELUCEL is a natural wheat fiber from JELU. It holds water, helps food stay soft and take in less oil. For food makers. Ask us on WhatsApp.
+- [FRYSOL®](https://sreenidhifoodsystems.com/products/frysol.html): FRYSOL is a powder that helps clean dark, used frying oil, so you can use it for longer. For hotels, snack makers and sweet makers. Try 1 kg.
+- [Magic Oil Filters](https://sreenidhifoodsystems.com/products/magic-oil-filters.html): Filter hot frying oil and ghee, wash the filter and use it again. Takes out burnt bits and fine dirt. Three sizes. Order on WhatsApp.
+- [NaSure® 19](https://sreenidhifoodsystems.com/products/nasure-19.html): NaSure 19 helps biscuits, namkeen and bars stay fresh for longer, the natural way, for about ₹5 per kg of oil, fat or batter. Try 1 kg.
+- [NaSure® 19 for biscuits and cookies](https://sreenidhifoodsystems.com/products/nasure-19-biscuits-cookies-rusk.html): Rosemary and vitamin E help keep the old, rancid smell out of biscuits, cookies and rusk, for about ₹5 per kg of batter. Try 1 kg in your own recipe.
+- [NaSure® 19 for frying oil and namkeen](https://sreenidhifoodsystems.com/products/nasure-19-frying-oil-namkeen.html): Rosemary and vitamin E help protect frying oil and keep the old smell out of namkeen and chips, for about ₹5 per kg of oil. Try 1 kg in your own recipe.
+- [NaSure® 19 for protein bars](https://sreenidhifoodsystems.com/products/nasure-19-protein-bars.html): Rosemary and vitamin E help the nuts, seeds and oils in protein bars stay fresh, for about ₹5 per kg of bars. Try 1 kg in your own recipe.
+- [NaSure® 37L](https://sreenidhifoodsystems.com/products/nasure-37l.html): NaSure 37L is a natural antioxidant that mixes into water-based food, where oil-type antioxidants are hard to use. Ask us about your food.
+- [NaSure® 70](https://sreenidhifoodsystems.com/products/nasure-70.html): NaSure 70 is a natural antioxidant that helps masalas, spices and seasonings keep their color for longer. Ask us about your spice mix.
+- [Perfect Vanilla & Aroma Ingredients](https://sreenidhifoodsystems.com/products/perfect-vanilla-and-aroma-ingredients.html): Compare Perfect Vanilla powders for cakes, biscuits and frozen desserts: Classic, Sweet & Creamy and Fruit Punch, plus pure ethyl vanillin.
+- [Perfect Vanilla Classic](https://sreenidhifoodsystems.com/products/perfect-vanilla-classic.html): Perfect Vanilla Classic is a vanilla powder with the taste everyone knows, for cakes, biscuits, bakery products and frozen desserts.
+- [Perfect Vanilla Fruit Punch](https://sreenidhifoodsystems.com/products/perfect-vanilla-fruit-punch.html): Perfect Vanilla Fruit Punch is a vanilla powder with a fruit note, for bakery and desserts that should taste a little different.
+- [Perfect Vanilla Sweet and Creamy](https://sreenidhifoodsystems.com/products/perfect-vanilla-sweet-and-creamy.html): Perfect Vanilla Sweet & Creamy is a vanilla powder with sweet and creamy notes, for food that needs a richer vanilla taste.
+- [Ethyl Vanillin Pure](https://sreenidhifoodsystems.com/products/ethyl-vanillin-pure.html): Pure ethyl vanillin, a flavoring for biscuits and chocolate, also used to make other flavors. Tell us what you make and ask on WhatsApp.
 
 ## Technical guides
 
-- [Why do cakes spoil even after packing?](https://sreenidhifoodsystems.com/insights/why-cakes-spoil-after-packing.html) A sealed pack can slow quality loss. What happens first to the cake — a firm crumb, a rancid smell or visible mould — helps a bakery narrow down the cause.
-- [Understanding Food Shelf Life](https://sreenidhifoodsystems.com/insights/understanding-food-shelf-life.html): A practical guide to increasing food shelf life by identifying microbial spoilage, oxidation, moisture migration, texture change, processing and packaging factors.
-- [Oxidation & Rancidity Control](https://sreenidhifoodsystems.com/insights/oxidation-rancidity-control.html): Understand oxidation and rancidity control in fats, frying oils, biscuits, bakery, snacks and dry foods, including natural and conventional antioxidant paths.
-- [Frying-Oil Management](https://sreenidhifoodsystems.com/insights/frying-oil-management.html): Learn how frying-oil antioxidants, treatment powder and filtration address different stages of oil degradation in food manufacturing and HoReCa operations.
+- [Why does my namkeen smell of old oil?](https://sreenidhifoodsystems.com/insights/why-namkeen-smells-old.html) The oil inside the namkeen has gone bad, even if it is still crunchy. Check three things: your frying oil, the cooling and the packet.
+- [How do I keep biscuits and cookies crispy?](https://sreenidhifoodsystems.com/insights/how-to-keep-biscuits-crispy.html) Biscuits go soft when they take in water from the air. Cool them fully, seal them well and keep soft and crisp items apart. Here is how to check your own.
+- [How do I make sugar free or less sugar sweets?](https://sreenidhifoodsystems.com/insights/how-to-make-less-sugar-sweets.html) Most mithai cannot be fully sugar free, because milk, khoa and fruit have their own sugar. Less sugar is possible. Here is what to change and what to test.
+- [Sugar free, low sugar or no added sugar: what can you write on your pack?](https://sreenidhifoodsystems.com/insights/sugar-free-or-no-added-sugar-label.html) Each of these words has its own FSSAI rule. Dates, honey or jaggery do not make a sweet sugar free. Check your food before you print the label.
+- [Why does fungus come on ladoo?](https://sreenidhifoodsystems.com/insights/why-ladoo-gets-fungus.html) Fungus on ladoo needs water. It often comes from wet boondi, a box closed too warm, or wet hands and trays. See how to find your cause and fix it.
+- [Why are there water drops inside my cake packet?](https://sreenidhifoodsystems.com/insights/water-drops-inside-cake-packet.html) The cake was packed too warm. Its steam turns to water inside the wrapper, and fungus likes that wet spot. Here is how to find the cause and fix it.
+- [Which Indian sweets spoil first, and which ones last?](https://sreenidhifoodsystems.com/insights/which-indian-sweets-spoil-first.html) Wet milk sweets spoil first. Dry sweets made with roasted flour and ghee last longest. See the FSSAI example list and what to do for each group.
+- [Why does my frying oil foam, and when should I throw it out?](https://sreenidhifoodsystems.com/insights/why-frying-oil-foams.html) Bubbles from wet food are normal. Foam that stays on top is a warning. Find the cause, fix the easy ones, and know when the oil is finished.
+- [Why do my pakoda and sev turn oily?](https://sreenidhifoodsystems.com/insights/why-pakoda-and-sev-turn-oily.html) Most oil goes in after the food leaves the kadai, while it cools. Drain it hot, watch the water in your dough, and check your oil. Then look at the flour.
+- [My biscuits are still crisp. Why do they smell old?](https://sreenidhifoodsystems.com/insights/biscuits-crisp-but-smell-old.html) Crisp and fresh are two different things. The old smell comes from the fat inside, which reacts with air, heat and light. Here is how to slow it.
+- [Why is my eggless cake flat and dense?](https://sreenidhifoodsystems.com/insights/why-eggless-cake-is-flat-and-dense.html) The batter does not hold enough air. A cup and a weighing scale can show you why. Check mixing, waiting time and the oven before you change the recipe.
+- [Should bread go in the fridge? Stale bread and bread with fungus are different](https://sreenidhifoodsystems.com/insights/should-bread-go-in-the-fridge.html) The fridge slows fungus but makes bread hard faster. Keep bread at room temperature for quick sale and freeze the rest. See which problem you have.
+- [Is dark frying oil always bad? How to check before you decide](https://sreenidhifoodsystems.com/insights/is-dark-frying-oil-bad.html) Dark oil is a warning, but color alone cannot tell you if oil is finished. Learn what to check, when to clean it and when to throw it out.
+- [Why do protein bars turn hard, and why do they taste old?](https://sreenidhifoodsystems.com/insights/why-protein-bars-turn-hard.html) These are two different problems. Hard bars come from protein and water. Old taste comes from the oil in nuts. Learn to tell them apart before you fix them.
+- [Why do cakes spoil even after packing?](https://sreenidhifoodsystems.com/insights/why-cakes-spoil-after-packing.html): Fungus, dry crumb or a bad, oily smell in packed cake? See how to tell what went wrong first, and when a fungus control ingredient may help.
+- [What decides how long food lasts?](https://sreenidhifoodsystems.com/insights/understanding-food-shelf-life.html): Fungus, old smell, hard, soggy or weak taste? Find what spoils your food first, then choose the right fix. A simple guide for food makers.
+- [What is rancidity? The old oil smell, in simple words](https://sreenidhifoodsystems.com/insights/oxidation-rancidity-control.html) Rancidity is the old, bad smell and taste of oil and fat. It happens when oil meets air, heat and light. See where you find it and how to slow it.
+- [How do I make frying oil last?](https://sreenidhifoodsystems.com/insights/frying-oil-management.html): Dark, smoky or full of burnt bits? See the three jobs that make frying oil last: slow the damage, clean the oil and filter it.
 
 ## Important interpretation note
 
-Product suitability and dosage depend on formulation, process, packaging, storage conditions and the required shelf life. The website supports initial discovery; manufacturers should confirm the application with Sreenidhi and the relevant product specification before use.
-
-- [Xtendra® Mithai Magic](https://sreenidhifoodsystems.com/products/xtendra-mithai-magic.html): Product-name reference for Indian sweets and mithai manufacturers; current enquiries continue to Xtendra® Mithai Magic Plus.
-- [Xtendra® Bake Magic](https://sreenidhifoodsystems.com/products/xtendra-bake-magic.html): Product-name reference for cake and muffin manufacturers; current enquiries continue to Xtendra® Bake Magic Plus.
-- [Xtendra® Dezarto](https://sreenidhifoodsystems.com/products/xtendra-dezarto.html): Product-name reference for milk-based sweet manufacturers; current enquiries continue to Xtendra® Dezarto Plus.
+These products help control a problem. They do not guarantee a shelf life. Results depend on the recipe, hygiene, packing and storage, so each maker should test in their own recipe and check the FSSAI rule for their food. The product pages do not give a dose. Ask Sreenidhi on WhatsApp for steps for your recipe.
 
 ## Official social profiles
+
 - Instagram: https://instagram.com/sreenidhifoodsystems
 - Facebook: https://facebook.com/sreenidhifoodsystems
 - YouTube: https://www.youtube.com/@sreenidhifoodsystems

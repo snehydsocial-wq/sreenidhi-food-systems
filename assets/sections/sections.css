@@ -1,0 +1,44 @@
+/* Picture tiles for the industry pages and the FOSLIFE banner. Loads after bakery/cards.css. */
+.sec-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(16px,1.8vw,26px)}
+.sec-grid article{grid-column:span 2;container-type:inline-size}
+.sec-grid.is-two article.is-wide,.sec-grid article.is-half{grid-column:span 3}
+.sec-grid .bake{height:100%;display:flex;flex-direction:column}
+.sec-grid .bake h2{min-height:0;height:auto;padding:26px 26px 0;font-size:clamp(1.45rem,1.95vw,1.85rem);line-height:1.08}
+.sec-grid .bake .product{margin:auto 26px 0;padding:16px 0;font-size:1.06rem}
+.sec-grid .bake .product svg{width:42px;padding:10px;flex:none}
+.sec-pic{height:clamp(190px,17vw,236px);margin:18px 22px;display:flex;align-items:center;justify-content:center;gap:4%}
+.sec-pic>img{max-width:86%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 12px rgba(30,30,30,.16));transition:transform .5s var(--ease)}
+.sec-pic.is-many>img{width:0;flex:1;max-width:none}
+.sec-pic.is-photo{background:#fff;border-radius:18px;overflow:hidden}.sec-pic.is-photo>img{width:100%;max-width:none;object-fit:cover;object-position:50% 0;filter:none}
+.sec-pic span{position:relative;flex:1;min-width:0;height:100%;display:grid;place-items:center}
+.sec-pic span img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 12px 12px rgba(30,30,30,.16))}
+.sec-pic span svg{position:absolute;right:4%;bottom:2%;width:44px;border-radius:50%;box-shadow:0 0 0 3px #fff}
+.bake:hover .sec-pic>img{transform:scale(1.04)}
+
+/* FOSLIFE, in every industry */
+.fos{position:relative;isolation:isolate;overflow:hidden;grid-column:1/-1;min-height:clamp(360px,30vw,440px);border-radius:28px;background:radial-gradient(ellipse 60% 110% at 74% 56%,#1b5aa3 0,#061b3a 76%);color:#fff;display:flex;align-items:center}
+.fos:hover{color:#fff}
+.fos>div{padding:36px clamp(24px,4vw,58px);width:52%}
+.fos small{display:block;font-size:1.08rem;font-weight:600;color:var(--green)}
+.fos h2{text-wrap:balance;margin:12px 0 26px;padding:0;font-size:clamp(2.3rem,4.6vw,4.3rem);line-height:.98;letter-spacing:-.05em;font-weight:600;color:inherit}
+.fos h2 b{display:block;font-weight:inherit;color:var(--green)}
+.fos .fos-go{display:inline-flex;align-items:center;gap:14px;padding:10px 10px 10px 22px;border-radius:999px;background:var(--green);color:var(--ink);font-weight:600}
+.fos .fos-go i{width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-style:normal}
+.fos figure{position:absolute;z-index:-1;margin:0;right:0;top:0;bottom:0;width:50%}
+.fos figure img{position:absolute;object-fit:contain;filter:drop-shadow(0 22px 20px rgba(0,8,24,.5));transition:transform .7s var(--ease)}
+.fos .fos-pack{height:86%;left:50%;top:9%;translate:-50% 0}
+.fos .fos-a{width:27%;left:2%;bottom:7%}.fos .fos-b{width:26%;right:4%;top:9%}.fos .fos-c{width:26%;right:6%;bottom:6%}
+.fos:hover .fos-pack{transform:rotate(-3deg) scale(1.03)}.fos:hover .fos-a{transform:translate(-6px,-10px)}.fos:hover .fos-b{transform:translate(8px,-6px)}.fos:hover .fos-c{transform:translate(6px,8px)}
+.fos:focus-visible{outline:3px solid var(--green-deep);outline-offset:4px}
+/* bakery grid: the banner sits after the first full row */
+.bakegrid{--fos-after:3}.bakegrid>article{order:2}.bakegrid>.fos{order:1}.bakegrid>article:nth-child(-n+3){order:0}
+
+.bake-info .tag-row{margin-bottom:0}
+@media(max-width:1070px){.sec-grid article,.sec-grid article.is-half{grid-column:span 3}.sec-grid>article:nth-child(3),.sec-grid>article:nth-child(9):last-child{grid-column:1/-1}.bakegrid>article:nth-child(3){order:2}.fos>div{width:56%}}
+@media(max-width:705px){
+  .sec-grid{grid-template-columns:1fr}.sec-grid article,.sec-grid article.is-half,.sec-grid>article:nth-child(3),.sec-grid>article:nth-child(9):last-child{grid-column:1}
+  .sec-pic{height:190px}
+  .fos{min-height:0;display:block;border-radius:24px;padding-bottom:300px}.fos>div{width:auto;padding:28px 24px 0;position:relative}
+  .fos figure{top:auto;width:100%;height:290px}.fos .fos-pack{height:92%;top:2%}.fos h2{font-size:clamp(2.2rem,11vw,3rem);margin-bottom:20px}
+}
+@media(prefers-reduced-motion:reduce){.sec-pic img,.fos img{transition:none!important;transform:none!important}}

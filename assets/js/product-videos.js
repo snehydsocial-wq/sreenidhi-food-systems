@@ -20,12 +20,8 @@ window.SREENIDHI_PRODUCT_VIDEOS = {
   "xtendra-08": "https://youtu.be/fBYE8AnKVXc",
   "xtendra-bake-magic-plus": "https://youtu.be/fBYE8AnKVXc",
   "xtendra-bakers-bread": "https://youtu.be/fBYE8AnKVXc",
-  "xtendra-cpro": "https://youtu.be/fBYE8AnKVXc",
-  "xtendra-dezarto-plus": "https://youtu.be/fBYE8AnKVXc",
   "xtendra-liquid-food-preservative": "https://youtu.be/fBYE8AnKVXc",
   "xtendra-mithai-magic-plus": "https://youtu.be/fBYE8AnKVXc",
-  "xtendra-spro": "https://youtu.be/fBYE8AnKVXc",
   "xtendra-mithai-magic": "https://youtu.be/fBYE8AnKVXc",
-  "xtendra-bake-magic": "https://youtu.be/fBYE8AnKVXc",
-  "xtendra-dezarto": "https://youtu.be/fBYE8AnKVXc"
+  "xtendra-bake-magic": "https://youtu.be/fBYE8AnKVXc"
 };
