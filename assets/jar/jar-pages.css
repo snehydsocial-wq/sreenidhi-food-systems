@@ -178,3 +178,7 @@
 @keyframes jar-food{from{translate:0 -5px;rotate:-2.5deg}to{translate:0 6px;rotate:2.5deg}}
 @keyframes jar-pack{from{translate:0 -5px}to{translate:0 5px}}
 @media(prefers-reduced-motion:reduce){.jar-light img,.jar-light img.is-in,.jar-plain .jar-stage img{animation:none;transition:none}}
+/* on its way: a light runs round under the pack */
+.jar-soon .jar-stage::before{content:"";position:absolute;left:50%;top:calc(50% + var(--ring-y,40%));width:var(--ring,300px);aspect-ratio:1;margin-top:calc(var(--ring,300px)/-2);border-radius:50%;background:conic-gradient(rgba(123,203,0,.12) 0 55%,#7bcb00 97%,#d8ff9e);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));mask:radial-gradient(closest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));transform-origin:50% 50%;animation:jar-soon 1.3s linear infinite}
+@keyframes jar-soon{from{transform:translateX(-50%) rotateX(79deg) rotate(0)}to{transform:translateX(-50%) rotateX(79deg) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.jar-soon .jar-stage::before{animation:none;transform:translateX(-50%) rotateX(79deg)}}
