@@ -168,3 +168,13 @@
   .bm-picks span{padding:13px 8px}
   .order-agree{margin:2px 0 14px}
 }
+/* the light pack: no 3D, for cheap phones */
+.jar-light{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.jar-light img{position:absolute;max-width:none;height:auto;opacity:0;transform:scale(.7);transition:opacity .6s ease calc(var(--i)*70ms),transform .9s var(--ease) calc(var(--i)*70ms)}
+.jar-light img.is-in{opacity:1;transform:none;animation:jar-food 3.4s ease-in-out calc(1s + var(--i)*-.55s) infinite alternate}
+.jar-light i{position:absolute;border:1.5px solid rgba(123,203,0,.75);border-radius:50%;background:radial-gradient(closest-side,rgba(0,6,18,.6),rgba(0,6,18,0))}
+.jar-plain .jar-stage img{animation:jar-pack 3.2s ease-in-out infinite alternate}
+.jar-light.is-off img{animation-play-state:paused}
+@keyframes jar-food{from{translate:0 -5px;rotate:-2.5deg}to{translate:0 6px;rotate:2.5deg}}
+@keyframes jar-pack{from{translate:0 -5px}to{translate:0 5px}}
+@media(prefers-reduced-motion:reduce){.jar-light img,.jar-light img.is-in,.jar-plain .jar-stage img{animation:none;transition:none}}

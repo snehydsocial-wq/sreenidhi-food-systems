@@ -39,7 +39,9 @@
     }
     measure(); light(); addEventListener('resize', measure); if (document.fonts) document.fonts.ready.then(measure);
     requestAnimationFrame(function (t) { before = since = t; frame(t); });
-    addEventListener('load', function () { photos.forEach(function (p) { if (p.dataset.src) p.src = p.dataset.src; }); });
+    // the other photos come one after the other, the next one needed first
+    const fetchNext = function (i) { const p = photos[i]; if (!p) return; const on = function () { fetchNext(i + 1); }; if (!p.dataset.src) return on(); p.onload = p.onerror = on; p.src = p.dataset.src; };
+    addEventListener('load', function () { fetchNext(0); });
     new IntersectionObserver(function (l) { seen = l[0].isIntersecting; }).observe(hero);
     // it waits while a finger or the mouse is on it, so the word can be pressed
     let letGo = 0;

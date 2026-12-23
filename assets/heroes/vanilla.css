@@ -101,3 +101,5 @@
   .vn-maker{padding:62px 18px}.vn-maker img{width:70%}
 }
 @media(prefers-reduced-motion:reduce){.vn-air path{animation:none}.vn-pick span img{transition:none}}
+/* phones: a smaller middle, so the food round it is seen */
+@media(max-width:760px){.is-cast.no-pack .jar-stage img{width:58%!important;height:auto!important;max-height:86%!important;object-fit:contain}}
