@@ -65,3 +65,11 @@ insights/sugar-free-or-no-added-sugar-label.html
 insights/how-to-make-less-sugar-sweets.html
 insights/how-to-keep-biscuits-crispy.html
 insights/why-namkeen-smells-old.html
+insights/what-do-ins-numbers-mean.html
+insights/potassium-sorbate-or-calcium-propionate.html
+insights/which-preservative-is-used-in-bread.html
+insights/rosemary-or-tbhq.html
+insights/which-antioxidant-for-biscuits-and-cookies.html
+insights/is-tbhq-used-in-namkeen.html
+insights/which-preservative-for-ladoo-and-burfi.html
+insights/which-preservative-is-used-in-cakes.html

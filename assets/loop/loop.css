@@ -1,0 +1,70 @@
+/* the loop videos: one block that plays by itself. Copied to site/assets/loop/ by finish.mjs */
+.lp{--cap:clamp(1.35rem,2.5vw,2.4rem);background:var(--ink);color:#fff;padding:clamp(64px,8vw,104px) 24px clamp(48px,5vw,72px);display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden}
+.lp h2{margin:0;font-size:clamp(2.1rem,4.6vw,4.4rem);line-height:1.04}
+.lp-say{display:grid;justify-items:center;align-items:end;width:100%}
+.lp-say>*{grid-area:1/1}
+.lp [data-t]{visibility:hidden;opacity:0;transition:opacity .3s ease,visibility 0s .3s}
+.lp [data-t].is-on{visibility:visible;opacity:1;transition:opacity .3s ease}
+
+/* wide: 1440 x 640. The words sit just under each food */
+.lp-frame{--w:min(100vw - 48px,1320px,max(620px,(100svh - 390px)*2.25));position:relative;width:min(100%,var(--w));aspect-ratio:1440/640;margin:10px 0 calc(var(--cap)*1.7 + 2.4rem)}
+.lp-home .lp-frame{aspect-ratio:1440/560;width:min(100%,1320px,max(620px,calc((100svh - 470px)*2.57)))}
+.lp-frame img,.lp-frame video{position:absolute;inset:0;width:100%;height:100%;display:block}
+.lp-frame video{opacity:0;transition:opacity .4s}
+.is-live .lp-frame video{opacity:1}
+/* the edges melt into the page */
+.lp-frame::after{content:"";position:absolute;inset:-1px;pointer-events:none;background:linear-gradient(90deg,var(--ink),rgba(6,27,58,0) 2.4%,rgba(6,27,58,0) 97.6%,var(--ink)),linear-gradient(var(--ink),rgba(6,27,58,0) 4%,rgba(6,27,58,0) 97%,var(--ink))}
+.lp-cap{z-index:1;position:absolute;top:100%;width:46%;translate:-50% 0;display:grid;justify-items:center;line-height:1.1}
+.lp-cap.a{left:24.3%}.lp-cap.b{left:75.7%}
+.lp-days .a{left:21.9%}.lp-days .b{left:78.1%}
+.lp-home .a{left:23.6%}.lp-home .b{left:76.4%}
+.lp-cap small{font-size:clamp(.95rem,1.25vw,1.15rem);line-height:1.5;color:#cbd6df}
+.lp-cap div{display:grid;justify-items:center}
+.lp-cap span{grid-area:1/1;display:flex;align-items:center;justify-content:center;gap:10px;font-size:var(--cap);font-weight:600;letter-spacing:-.035em;white-space:nowrap}
+.lp-cap svg{flex:none;width:1.15em;height:auto}
+.lp-cap .is-good{color:var(--green)}.lp-cap .is-bad{color:#ff8a80}
+.lp-long .lp-cap.a{left:50%;top:38%}.lp-long .lp-cap.b{left:50%;top:88%}
+.lp-long .lp-frame{margin-bottom:calc(var(--cap)*1.3)}
+.lp .bm-small{max-width:70ch;margin:0 auto;font-size:.85rem;line-height:1.45;color:#a9b8c6}
+
+.lp-play{align-self:flex-start;margin:-44px 0 0 max(0px,calc((100% - 1320px)/2));width:44px;height:44px;padding:0;border:1px solid #4d6b91;border-radius:50%;background:#0a2a57;color:#fff;display:grid;place-content:center;cursor:pointer}
+.lp-play:hover{border-color:var(--green)}.lp-play:focus-visible,.lp-dots button:focus-visible,.lp-say a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.lp-play svg{width:16px;height:16px;grid-area:1/1;fill:currentColor}
+.lp .i-play,.lp.is-running .i-pause{opacity:1}.lp .i-pause,.lp.is-running .i-play{opacity:0}
+
+/* home: four short stories in one loop */
+.lp-home{padding-top:clamp(44px,4vw,84px);padding-bottom:32px}
+.lp-home h2{font-size:clamp(2.6rem,min(6vw,9svh),5rem)}
+.lp-home .lp-say p{margin:8px 0 0;font-size:clamp(1.15rem,1.7vw,1.5rem);color:#cbd6df}
+.lp-say a{font-weight:600;border-bottom:2px solid var(--green);line-height:1.6}
+.lp-dots{display:flex;justify-content:center;margin-top:8px}
+.lp-dots button{border:0;background:none;padding:18px 5px;cursor:pointer}
+.lp-dots i{display:block;width:48px;height:5px;border-radius:5px;background:#31517a;overflow:hidden}
+.lp-dots i::after{content:"";display:block;height:100%;background:var(--green);transform:scaleX(var(--k,0));transform-origin:left}
+
+/* bake magic: the day between the two slices */
+.lp-count{z-index:1;position:absolute;left:50%;top:50%;translate:-50% -46%;margin:0;display:grid;line-height:.85;font-variant-numeric:tabular-nums;font-size:calc(var(--w)*.18)}
+.lp-count span{font-size:max(1rem,.1em);line-height:1.4;color:#c5d0d4}
+.lp-count b{font-weight:600;letter-spacing:-.06em}
+.lp-track{position:relative;width:min(100% - 30px,720px);height:5px;margin:6px 0 46px;border-radius:4px;background:#2b4a70}
+.lp-track i{position:absolute;inset:0;border-radius:4px;background:var(--green);transform-origin:left}
+.lp-track em{position:absolute;top:10px;transform:translateX(-50%);font-style:normal;font-size:.95rem;color:#c5d0d4}
+
+@media(max-width:760px){
+  .lp{--cap:1.45rem;padding:64px 16px 40px}
+  .lp h2{font-size:clamp(1.9rem,8.6vw,2.7rem);text-wrap:balance}
+  .lp-frame{width:min(100%,calc(74svh*.75),440px);aspect-ratio:720/960;margin:12px 0 26px}
+  .lp-pair .lp-cap{left:50%;width:100%}
+  .lp-pair .a{top:39%}.lp-pair .b{top:89.5%}
+  .lp-long .lp-cap.a{top:31%}.lp-long .lp-cap.b{top:80%}
+  .lp-days .lp-frame,.lp-home .lp-frame{width:min(100%,520px)}
+  .lp-days .lp-frame{aspect-ratio:720/480;margin:32vw 0 84px}
+  .lp-days .a{left:25%}.lp-days .b{left:73.7%}
+  .lp-count{top:auto;bottom:100%;translate:-50% 0;font-size:27vw}
+  .lp-home .lp-frame{aspect-ratio:720/420;margin:16px 0 60px}
+  .lp-home{--cap:1.3rem}
+  .lp-play{margin:-40px 0 0}
+  .lp>.bm-small{padding:0 52px}
+}
+@media(min-width:521px) and (max-width:760px){.lp-days .lp-frame{margin-top:180px}.lp-count{font-size:9rem}}
+@media(prefers-reduced-motion:reduce){.lp [data-t],.lp-frame video{transition:none}}

@@ -94,3 +94,8 @@
 .insight-card[href="why-pakoda-and-sev-turn-oily.html"]{--guide-pic:url(../jar/food/onion-pakora-l.webp)}
 .insight-card[href="sugar-free-or-no-added-sugar-label.html"]::after{content:"";order:3;flex:1 0 190px;margin-top:34px;min-height:190px;background:url(../jar/food/nutri-bar-l.webp) center/contain no-repeat}
 @media(max-width:760px){.guides-top{padding-top:124px}.insight-index-grid{padding-top:36px!important;padding-bottom:88px!important;gap:22px}.insight-card,.insight-card:hover,.insight-card:nth-child(n){padding:32px 28px}.insight-card:first-child,.insight-card:first-child:hover{padding:40px 28px}.guides-ask{padding:92px 18px 104px}}
+.insight-card[href="rosemary-or-tbhq.html"]::after,.insight-card[href="potassium-sorbate-or-calcium-propionate.html"]::after,.insight-card[href="what-do-ins-numbers-mean.html"]::after{content:"";order:3;flex:1 0 190px;margin-top:34px;min-height:190px;background:var(--guide-pic) center/contain no-repeat}
+.insight-card[href="rosemary-or-tbhq.html"]{--guide-pic:url(../images/guides/food-rosemary.webp)}
+.insight-card[href="potassium-sorbate-or-calcium-propionate.html"]{--guide-pic:url(../images/guides/cake-bread.webp)}
+.insight-card[href="what-do-ins-numbers-mean.html"]{--guide-pic:url(../images/guides/three-foods.webp)}
+.insight-card[href="which-preservative-for-ladoo-and-burfi.html"]{--guide-pic:url(../heroes/motichoor-laddu.webp)}
