@@ -73,3 +73,9 @@ insights/which-antioxidant-for-biscuits-and-cookies.html
 insights/is-tbhq-used-in-namkeen.html
 insights/which-preservative-for-ladoo-and-burfi.html
 insights/which-preservative-is-used-in-cakes.html
+insights/how-to-increase-cake-shelf-life.html
+insights/how-to-increase-biscuit-shelf-life.html
+insights/how-to-increase-chapati-shelf-life.html
+insights/how-to-increase-namkeen-shelf-life.html
+insights/how-to-increase-bread-shelf-life.html
+insights/how-to-increase-shelf-life-of-indian-sweets.html
