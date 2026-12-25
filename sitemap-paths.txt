@@ -1,5 +1,6 @@
 index.html
 about.html
+gallery.html
 products.html
 contact.html
 insights/index.html
