@@ -1,0 +1,39 @@
+/* "How to use it" with real kitchen clips: Magic Oil Filters and FRYSOL pages. Made by how.mjs */
+.mf-how{padding:120px max(24px,calc((100vw - 1320px)/2));background:#f6f3e9;color:var(--ink)}
+.mf-how header{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.mf-how h2{margin:0;font-size:clamp(2.2rem,4vw,3.9rem)}
+.mf-how ol{list-style:none;margin:54px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,36px)}
+.mf-how li{overflow:hidden;border-radius:28px;background:#fff}
+.mf-how li>div{position:relative;aspect-ratio:4/3;overflow:hidden}
+.mf-how img,.mf-how video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.mf-how video{opacity:0;transition:opacity .4s}.mf-how video.is-live{opacity:1}
+.mf-how .is-pack img{object-fit:contain;padding:8%}
+.mf-how p{margin:0;padding:28px 30px 34px;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center}
+.mf-how i{grid-row:1/3;align-self:start;width:54px;height:54px;border-radius:50%;background:var(--green);display:grid;place-items:center;font-style:normal;font-weight:700;font-size:1.5rem}
+.mf-how b{font-size:clamp(1.8rem,2.6vw,2.5rem);line-height:1.1;font-weight:600;letter-spacing:-.04em}
+.mf-how p span{margin-top:4px;font-size:1.15rem;line-height:1.35}
+.mf-how button{flex:none;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-content:center;cursor:pointer}
+.mf-how button[hidden]{display:none}.mf-how button:focus-visible{outline:3px solid var(--green-deep);outline-offset:4px}
+.mf-how svg{width:16px;height:16px;grid-area:1/1;fill:currentColor}
+.mf-how .i-pause,.mf-how.is-running .i-play{display:none}.mf-how.is-running .i-pause{display:block}
+.mf-how .is-four{grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.6vw,24px)}.mf-how .is-four li{display:flex;flex-direction:column}.mf-how .is-four p{padding:24px 22px 26px;column-gap:12px}.mf-how .is-four i{width:44px;height:44px;font-size:1.25rem}.mf-how .is-four b{font-size:clamp(1.5rem,1.9vw,1.9rem);min-height:44px;display:flex;align-items:center}.mf-how .is-four p span{grid-column:1/-1;margin-top:12px}
+.mf-how li>.button{width:auto;min-width:0;margin:auto 22px 26px;justify-content:space-between}
+@media(max-width:1100px){.mf-how .is-four{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.mf-how{padding-block:80px}.mf-how ol,.mf-how .is-four{grid-template-columns:1fr;margin-top:32px}}
+@media(prefers-reduced-motion:reduce){.mf-how video{transition:none}}
+/* the oil story cards: two products in the first one */
+.fw .fw-in{display:block;color:inherit;border-top:1px solid #dfe5e2;margin-top:12px;padding-top:12px}.fw span+.fw-in{margin-top:22px}.fw .fw-in strong{margin:0}
+.fw .fw-in:hover strong{text-decoration:underline;text-underline-offset:4px}.fw .fw-in:focus-visible{outline:3px solid var(--green-deep);outline-offset:4px}
+.fw-pic .is-jar.is-left{left:18%}
+@media(max-width:900px){.fw article .fw-pic{grid-row:1/span 4}.fw article .fw-pic img:first-child{width:min(84%,190px);top:34%}.fw article .is-jar{top:68%;height:52%}.fw article .is-jar.is-left{left:32%}.fw article .is-jar:not(.is-left){left:68%}.fw article .fw-in strong{margin:0}.fw article .fw-in:last-child{margin-bottom:16px}.fw article>span+.fw-in{margin-top:12px}}
+/* what FRYSOL saves */
+.fs-save{padding:120px max(24px,calc((100vw - 1320px)/2));background:#fff;color:var(--ink)}.fs-save h2{margin:0;font-size:clamp(2.2rem,4vw,3.9rem)}
+.fs-save ul{list-style:none;margin:54px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,36px)}
+.fs-pic{aspect-ratio:4/3;border-radius:28px;background:var(--mist);overflow:hidden;display:grid;place-items:center}.fs-pic.is-gas{background:var(--navy)}
+.fs-pic img{width:78%;height:86%;object-fit:contain}.fs-pic svg{display:block;width:100%;height:100%}
+.fs-save b{display:block;margin-top:24px;font-size:clamp(1.9rem,2.8vw,2.7rem);line-height:1.05;font-weight:600;letter-spacing:-.04em}.fs-save li>span{display:block;margin-top:8px;font-size:1.2rem;line-height:1.35}
+.fs-save .bm-small{margin-top:36px;color:#3d4c58}.fs-f{animation:fs-f 1.1s ease-in-out infinite alternate}@keyframes fs-f{0%{transform:scale(1,.8)}45%{transform:scale(.94,1)}100%{transform:scale(1.04,.88)}}
+.fs-hand{transform-origin:200px 150px;animation:fs-h 8s linear infinite}@keyframes fs-h{to{transform:rotate(360deg)}}
+@media(max-width:760px){.fs-save{padding:80px 18px}.fs-save ul{grid-template-columns:1fr;gap:34px;margin-top:32px}.fs-save b{margin-top:18px}}
+@media(prefers-reduced-motion:reduce){.fs-f,.fs-hand{animation:none}}
+@media(min-width:1000px){.is-cast.no-pack .jar-stage img{padding-top:26px}}

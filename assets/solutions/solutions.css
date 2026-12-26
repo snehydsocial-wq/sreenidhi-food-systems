@@ -105,3 +105,9 @@ html,body,.page-main{overflow:visible;overflow-x:clip}
 .sol-pick+.bake-info,.sol-pick~.bake-info{margin-top:96px}.sol-pick~.bake-info .bake-guide{margin-top:0;padding-bottom:120px}
 .sol-pick~.sol-ask,.bake-info+#contact.sol-ask{padding-top:120px;padding-bottom:130px}
 @media(max-width:705px){.sol-pick{padding-top:72px}.sol-pick+.bake-info,.sol-pick~.bake-info{margin-top:68px}.sol-pick~.bake-info .bake-guide{padding-bottom:80px}.sol-pick~.sol-ask,.bake-info+#contact.sol-ask{padding-top:84px;padding-bottom:96px}}
+/* two whole bowls (owner, 27 December: never one bowl that is half dark, half gold) */
+.sol-two{position:relative;justify-self:center;width:min(100%,640px);aspect-ratio:1.12}
+.sol-two>div{position:absolute;width:62%;filter:drop-shadow(0 24px 24px rgba(0,8,24,.5))}.sol-two img{display:block;width:100%}
+.sol-two .is-bad{left:0;top:0}.sol-two .is-good{right:0;bottom:0}
+.sol-two b{position:absolute;width:clamp(42px,4.4vw,62px);line-height:0;border-radius:50%;box-shadow:0 0 0 4px var(--ink)}.sol-two .sol-no{left:2%;top:36%}.sol-two .sol-yes{right:2%;bottom:0}
+@media(max-width:760px){.sol-two{width:min(86%,46svh)}}

@@ -229,3 +229,6 @@ html:has(link[rel="canonical"][href*="/insights/"]:is([href*="/what-do-ins"])){-
 }
 @media(max-width:720px){.page-main .story header{padding-top:112px}}
 /* ==== GUIDES END ==== */
+
+/* very small phones: the menu button stays inside the bar */
+@media(max-width:350px){.nav-shell{gap:10px}.site-back{margin-right:0}.brand{width:150px}}
