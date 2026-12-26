@@ -7,5 +7,7 @@
 .brochure b{font-size:clamp(1.6rem,3vw,2.8rem);line-height:1.08;font-weight:600;letter-spacing:-.03em;max-width:12ch}
 .brochure small{font-size:.95rem}
 .brochure a:focus-visible{outline:3px solid #4d8500;outline-offset:10px;border-radius:8px}
+.brochure:has(a+a){grid-template-columns:auto auto;justify-content:center;gap:40px clamp(40px,7vw,120px)}.brochure:has(a+a) img{width:clamp(130px,14vw,190px)}.brochure:has(a+a) b{font-size:clamp(1.5rem,2.2vw,2.1rem)}
+@media(max-width:900px){.brochure:has(a+a){grid-template-columns:auto}}
 @media(max-width:520px){.brochure a{gap:20px}.brochure .button{padding-inline:16px;font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){.brochure img{transition:none}}
