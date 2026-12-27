@@ -1,4 +1,5 @@
 index.html
+food-makers-across-india.html
 about.html
 gallery.html
 products.html

@@ -1,0 +1,14 @@
+/* Food makers across India. Made by src/makers-page.mjs */
+.makers{background:#f6f3e9;color:var(--ink)}
+.mk-top{padding:clamp(150px,22vh,230px) var(--side) clamp(90px,14vh,150px);text-align:center;color:#fff;background:radial-gradient(ellipse 80% 80% at 50% 78%,#1c5599 0,#0f3a72 40%,var(--ink) 84%)}
+.mk-top p{margin:22px auto 38px;max-width:32ch;font-size:clamp(1.2rem,1.8vw,1.55rem);line-height:1.4;color:#dbe5ee}
+.mk-talk,.mk-food,.mk-faq{padding:clamp(84px,11vw,140px) var(--side) 0}.makers h2{text-align:center}
+.mk-grid{margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:24px}.mk-grid>div{padding:clamp(28px,3.6vw,48px);border-radius:30px;background:#fff}
+.mk-grid h3{font-size:clamp(1.9rem,2.8vw,2.6rem);line-height:1.3;letter-spacing:0}.mk-grid small{display:block;margin-top:6px;font-size:1.05rem;font-weight:600;color:#2f7a00}.mk-grid p{margin:20px 0 0;font-size:1.15rem;line-height:1.7;color:#43525e}
+.mk-food{text-align:center}.mk-food ul{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.mk-food li a{display:block;height:100%;padding:34px 18px;border-radius:30px;background:#fff}
+.mk-food img{width:100%;height:140px;object-fit:contain;filter:drop-shadow(0 16px 14px rgba(20,34,50,.22));transition:transform .4s var(--ease)}.mk-food li a:hover img{transform:translateY(-6px)}.mk-food b{display:block;margin-top:24px;font-size:1.6rem;font-weight:600;letter-spacing:-.03em}.mk-food small{display:block;margin-top:10px;font-size:1.1rem;line-height:1.35;color:#43525e}
+.mk-head{padding:clamp(84px,11vw,140px) var(--side) 0;text-align:center}.mk-head>div{padding:clamp(64px,8vw,110px) 24px;border-radius:30px;color:#fff;background:radial-gradient(ellipse 80% 100% at 50% 90%,#1c5599 0,#0f3a72 45%,var(--ink) 90%)}.mk-head p{margin:20px 0 34px;font-size:1.35rem;color:#dbe5ee}.mk-tel{display:table;margin:24px auto 0;font-size:1.2rem;font-weight:600}
+.mk-faq{padding-bottom:clamp(84px,11vw,140px)}.mk-faq h2{margin-bottom:44px}.mk-faq details{max-width:820px;margin:auto;border-bottom:1px solid rgba(6,27,58,.18)}.mk-faq summary{padding:24px 0;font-size:1.3rem;font-weight:600;cursor:pointer}.mk-faq details p{margin:0;padding:0 0 28px;font-size:1.15rem;line-height:1.5;color:#43525e}
+@media(max-width:1000px){.mk-food ul{grid-template-columns:1fr 1fr}}
+@media(max-width:705px){.mk-grid{grid-template-columns:1fr;gap:16px;margin-top:42px}.mk-grid>div{border-radius:24px}.mk-food ul{gap:14px;margin-top:42px}.mk-food li a{padding:24px 12px;border-radius:24px}.mk-food img{height:100px}.mk-food b{font-size:1.3rem}.mk-food small{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.mk-food img{transition:none}}
