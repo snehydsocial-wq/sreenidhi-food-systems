@@ -81,3 +81,6 @@ insights/how-to-increase-chapati-shelf-life.html
 insights/how-to-increase-namkeen-shelf-life.html
 insights/how-to-increase-bread-shelf-life.html
 insights/how-to-increase-shelf-life-of-indian-sweets.html
+insights/calcium-propionate-in-cake.html
+insights/calcium-propionate-in-sweets.html
+insights/potassium-sorbate-or-sorbic-acid.html
