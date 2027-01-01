@@ -50,7 +50,13 @@
 .lp-track i{position:absolute;inset:0;border-radius:4px;background:var(--green);transform-origin:left}
 .lp-track em{position:absolute;top:10px;transform:translateX(-50%);font-style:normal;font-size:.95rem;color:#c5d0d4}
 
+/* bake magic: a clock in the same place, no numbers */
+.lp-clock{width:calc(var(--w)*.15);height:auto;overflow:visible}
+.lp-clock g{transform-origin:50px 50px;transform:rotate(var(--a,0deg))}
+.lp-clock .m{--a:var(--m,0deg)}.lp-clock .h{--a:calc(var(--h,0deg) + 120deg)}
+
 @media(max-width:760px){
+  .lp-clock{width:25vw;max-width:150px}
   .lp{--cap:1.45rem;padding:64px 16px 40px}
   .lp h2{font-size:clamp(1.9rem,8.6vw,2.7rem);text-wrap:balance}
   .lp-frame{width:min(100%,calc(74svh*.75),440px);aspect-ratio:720/960;margin:12px 0 26px}

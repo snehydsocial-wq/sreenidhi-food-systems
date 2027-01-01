@@ -182,3 +182,10 @@
 .jar-soon .jar-stage::before{content:"";position:absolute;left:50%;top:calc(50% + var(--ring-y,40%));width:var(--ring,300px);aspect-ratio:1;margin-top:calc(var(--ring,300px)/-2);border-radius:50%;background:conic-gradient(rgba(123,203,0,.12) 0 55%,#7bcb00 97%,#d8ff9e);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));mask:radial-gradient(closest-side,transparent calc(100% - 13px),#000 calc(100% - 12px));transform-origin:50% 50%;animation:jar-soon 1.3s linear infinite}
 @keyframes jar-soon{from{transform:translateX(-50%) rotateX(79deg) rotate(0)}to{transform:translateX(-50%) rotateX(79deg) rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.jar-soon .jar-stage::before{animation:none;transform:translateX(-50%) rotateX(79deg)}}
+/* product details */
+.pd{padding:96px max(24px,calc((100vw - 1180px)/2));background:#fff;color:var(--ink);display:grid;grid-template-columns:.8fr 1.2fr;gap:30px 72px;align-items:start}
+.pd h2{margin:0;font-size:clamp(2.1rem,3.4vw,3.2rem);line-height:1;letter-spacing:-.045em;font-weight:600}
+.pd p{margin:20px 0 0;max-width:24em;font-size:1.2rem;line-height:1.5;color:#43525e}
+.pd .jar-facts{margin:0;font-size:1.1rem}
+.fl-types .jar-facts{max-width:640px;margin:34px 0 0;font-size:1.2rem;text-align:left}
+@media(max-width:800px){.pd{grid-template-columns:1fr;padding:60px 18px}.pd p{margin-top:14px;font-size:1.1rem}.pd .jar-facts{font-size:1.02rem}}

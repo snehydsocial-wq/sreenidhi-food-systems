@@ -2,7 +2,7 @@
 // Without this file, with reduced motion, or if a phone refuses to play it, the finished picture and its words simply show.
 (function () {
   document.querySelectorAll('[data-loop]').forEach(function (s) {
-    const v = s.querySelector('video'), button = s.querySelector('.lp-play'), dots = Array.from(s.querySelectorAll('.lp-dots button')), day = s.querySelector('[data-day]'), bar = s.querySelector('[data-bar]');
+    const v = s.querySelector('video'), button = s.querySelector('.lp-play'), dots = Array.from(s.querySelectorAll('.lp-dots button')), day = s.querySelector('[data-day]'), bar = s.querySelector('[data-bar]'), clock = s.querySelector('[data-clock]');
     const words = Array.from(s.querySelectorAll('[data-t]')).map(function (el) { return { el: el, on: null, t: el.dataset.t.split(';').map(function (x) { return x.split(',').map(Number); }) }; });
     const path = day && JSON.parse(day.dataset.day), phone = matchMedia('(max-width:760px)'), net = navigator.connection;
     let near = false, seen = false, settled = false, wants = !matchMedia('(prefers-reduced-motion: reduce)').matches && !(net && net.saveData), started = false;
@@ -10,6 +10,8 @@
       const t = v.currentTime;
       words.forEach(function (w) { const on = w.t.some(function (x) { return t >= x[0] && t < x[1]; }); if (on !== w.on) { w.on = on; w.el.classList.toggle('is-on', on); } });
       dots.forEach(function (d, i) { d.firstElementChild.style.setProperty('--k', Math.min(1, Math.max(0, t / v.duration * dots.length - i)) || 0); });
+      // the clock: turns while the fungus grows, then rests
+      if (clock) { const k = Math.min(1, t / Number(clock.dataset.clock)); clock.style.setProperty('--m', k * 4320 + 'deg'); clock.style.setProperty('--h', k * 360 + 'deg'); }
       if (path) {
         let n = path[path.length - 1][1]; for (let i = 1; i < path.length; i++) if (t <= path[i][0]) { const a = path[i - 1], b = path[i]; n = a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0]); break; }
         const text = String(Math.floor(n + 1e-6)); if (day.textContent !== text) day.textContent = text; bar.style.transform = 'scaleX(' + n / 40 + ')';
